@@ -1,0 +1,12 @@
+{
+  "repository": "getsentry/skills",
+  "source_url": "https://github.com/getsentry/skills/tree/d12f250460ffd961f549dbebf7eeb0cf4afd4c2e/skills/code-simplifier",
+  "source_path": "skills/code-simplifier",
+  "commit": "d12f250460ffd961f549dbebf7eeb0cf4afd4c2e",
+  "checkout": "[REDACTED_LOCAL_PATH]",
+  "upstream_manifest_sha256": "988c15d3883f97162d60d170b38986e328606abfd5f808ad36fcdbdc81e9c882",
+  "installed_on": "2026-10-31",
+  "adaptation": "Codex entrypoint with project/version scope; original content retained in references/upstream.md",
+  "personalization_status": "Minimal compatibility adaptation; deeper project personalization deferred",
+  "source_auto_update_policy": "Source checkout may update; installed copies stay pinned until reviewed"
+}

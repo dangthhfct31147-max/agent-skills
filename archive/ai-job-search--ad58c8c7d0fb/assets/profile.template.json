@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "communication": {
+    "language": "vi",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "style": "Nêu kết quả trước; rõ, cụ thể; chủ động trong phạm vi; kiểm bản xuất thực tế"
+  },
+  "identity": {
+    "name": null,
+    "email": null,
+    "phone": null,
+    "location": null,
+    "links": []
+  },
+  "targets": {
+    "roles": [],
+    "markets": [],
+    "opportunity_types": [],
+    "workplace_preferences": [],
+    "relocation": null,
+    "available_from": null,
+    "salary_expectation": null
+  },
+  "professional_languages": null,
+  "work_authorization": null,
+  "education": [],
+  "experience": [],
+  "projects": [],
+  "skills": [],
+  "evidence": [],
+  "notes": "Mảng trống và null là chưa cung cấp, không phải xác nhận không có kinh nghiệm hoặc năng lực. Chỉ dùng claim có nguồn và xác nhận phù hợp."
+}

@@ -1,0 +1,12 @@
+{
+  "repository": "github/awesome-copilot",
+  "source_url": "https://github.com/github/awesome-copilot/tree/5269f7ea2d6c3a9bfda5ed878b6726cf509121fd/skills/dotnet-best-practices",
+  "source_path": "skills/dotnet-best-practices",
+  "commit": "5269f7ea2d6c3a9bfda5ed878b6726cf509121fd",
+  "checkout": "[REDACTED_LOCAL_PATH]",
+  "upstream_manifest_sha256": "3181f44dfc866313c96cd784a7f003b4b109836a6f02648f95b3323e73e85d62",
+  "installed_on": "2026-10-31",
+  "adaptation": "Codex entrypoint with project/version scope; original content retained in references/upstream.md",
+  "personalization_status": "Minimal compatibility adaptation; deeper project personalization deferred",
+  "source_auto_update_policy": "Source checkout may update; installed copies stay pinned until reviewed"
+}

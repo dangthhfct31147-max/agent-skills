@@ -1,6 +1,11 @@
 # Agent Skills
 
-Bộ 9 skill cho coding agent, phục vụ nghiên cứu có nguồn, thẩm định kỹ thuật, phân tích quyết định và viết báo cáo. Mỗi mục có một `SKILL.md` với tình huống sử dụng, các bước thực hiện và tiêu chí kiểm kết quả. Một số skill kèm tài liệu tham chiếu và ví dụ.
+Bộ sưu tập dùng để thực hành và ghi lại cách triển khai kỹ năng cho coding agent, từ nghiên cứu có nguồn đến thẩm định kỹ thuật và điều phối công việc.
+
+Bản công khai ngày 10/12/2026 có 73 gói, gồm 10 skill được trình bày ở bảng bên dưới và 63 gói trong [danh mục lưu trữ](CATALOG.md). Danh mục lưu trữ ghi giấy phép theo từng gói và giữ riêng các biến thể cùng tên.
+
+- [Rule phối hợp với agent](rules/AGENTS.md) mô tả cách giao việc, kiểm chứng kết quả và xử lý thay đổi.
+- [ProjectOS](projects/ProjectOS/README.md) minh họa cách AI hỗ trợ quản lý vòng đời dự án. Bộ hồ sơ gồm hướng dẫn, [rule của dự án](projects/ProjectOS/AGENTS.md) và [registry](projects/ProjectOS/PROJECT_REGISTRY.md).
 
 | Skill | Dùng khi |
 | --- | --- |
@@ -13,6 +18,7 @@ Bộ 9 skill cho coding agent, phục vụ nghiên cứu có nguồn, thẩm đ�
 | [Industry safety review](skills/industry-safety-review/SKILL.md) | Rà mối nguy, rào chắn, bằng chứng vận hành và điều kiện dừng. |
 | [Report writing](skills/report-writing/SKILL.md) | Viết báo cáo khoa học, kỹ thuật hoặc chính sách từ dữ kiện và nguồn có thể kiểm tra. |
 | [Analytical report review](skills/analytical-report-review/SKILL.md) | Phân xử nhận xét trái chiều và kiểm các luận điểm ảnh hưởng đến khuyến nghị. |
+| [Agent skill maintenance](skills/agent-skill-maintenance/SKILL.md) | Kiểm kê manifest, nhóm trùng và nguồn của các skill đã cài. |
 
 ## Cách dùng
 
@@ -23,3 +29,9 @@ Bộ 9 skill cho coding agent, phục vụ nghiên cứu có nguồn, thẩm đ�
 ## Nguồn
 
 Phần lớn nội dung là các quy trình được phát triển cho bộ kỹ năng cá nhân, có dẫn nguồn công khai trong từng mục khi sử dụng nghiên cứu hoặc tài liệu tham khảo. Skill API là bản thích ứng từ Addy Osmani. [Mã nguồn theo đúng commit](https://github.com/addyosmani/agent-skills/tree/eb07f19f52c2669f2364897aaa293e2aaddd7b1c/skills/api-and-interface-design) · [Giấy phép MIT của skill API](skills/api-and-interface-design/LICENSE)
+
+## Phạm vi và dữ liệu đã che
+
+Các gói trong danh mục lưu trữ là bản sao hoặc bản thích ứng của tài liệu có giấy phép đi kèm. Quyền tác giả và giấy phép nằm tại từng gói. Công cụ, dịch vụ và quyền truy cập cần được thiết lập theo hướng dẫn của client trước khi chạy.
+
+Dấu ngoặc vuông như [REDACTED_LOCAL_PATH], [REDACTED_SECRET] và [REDACTED_PRIVATE_PROJECT_RECORD] đánh dấu dữ liệu đã được che. Bản sao đầy đủ gồm 1.056 gói được lưu riêng. Các bản chứa nội dung hạn chế chia sẻ hoặc còn cần xác minh thêm nằm ở kho riêng.

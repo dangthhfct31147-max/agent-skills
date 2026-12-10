@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "confirmed_as_of": "[REDACTED_PERSONAL_CONTEXT]",
+  "source": "[REDACTED_PERSONAL_CONTEXT]",
+  "current_education": {
+    "stage": "[REDACTED_PERSONAL_CONTEXT]",
+    "grade": "[REDACTED_PERSONAL_CONTEXT]",
+    "country": "[REDACTED_PERSONAL_CONTEXT]",
+    "status": "[REDACTED_PERSONAL_CONTEXT]",
+    "school_name": "[REDACTED_PERSONAL_CONTEXT]",
+    "class_name": "[REDACTED_PERSONAL_CONTEXT]",
+    "semester_1_midterm_status": "[REDACTED_PERSONAL_CONTEXT]"
+  },
+  "planned_study": {
+    "institution": "[REDACTED_PERSONAL_CONTEXT]",
+    "institution_short_name": "[REDACTED_PERSONAL_CONTEXT]",
+    "field": "[REDACTED_PERSONAL_CONTEXT]",
+    "status": "[REDACTED_PERSONAL_CONTEXT]",
+    "official_program_name": null,
+    "admission_confirmed": null,
+    "enrollment_confirmed": null,
+    "intake": null,
+    "graduation_date": null
+  },
+  "career_goal": {
+    "preferred_market": "[REDACTED_PERSONAL_CONTEXT]",
+    "priority": "[REDACTED_PERSONAL_CONTEXT]",
+    "specific_roles": [],
+    "time_horizon": null,
+    "internship_preference": null
+  },
+  "unknowns": {
+    "age": null,
+    "citizenship": null,
+    "work_authorization": null,
+    "english_level": null,
+    "test_scores": null,
+    "salary_expectation": null
+  },
+  "interpretation": "[REDACTED_PERSONAL_CONTEXT]",
+  "active_profile": {
+    "path": "[REDACTED_LOCAL_PATH]",
+    "purpose": "[REDACTED_LOCAL_PATH]",
+    "updated_on": "[REDACTED_LOCAL_PATH]"
+  },
+  "profile_evidence_note": "[REDACTED_LOCAL_PATH]"
+}

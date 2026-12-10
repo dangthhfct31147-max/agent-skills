@@ -1,0 +1,12 @@
+{
+  "repository": "affaan-m/ECC",
+  "source_url": "https://github.com/affaan-m/ECC/tree/b38be6a7f6350964d59328b52f0624e1d1d552d1/skills/python-patterns",
+  "source_path": "skills/python-patterns",
+  "commit": "b38be6a7f6350964d59328b52f0624e1d1d552d1",
+  "checkout": "[REDACTED_LOCAL_PATH]",
+  "upstream_manifest_sha256": "103e0130dac33a49d26705fc5a2df804980fcab6a0138d65bc7f370a987d49f6",
+  "installed_on": "2026-10-31",
+  "adaptation": "Codex entrypoint with project/version scope; original content retained in references/upstream.md",
+  "personalization_status": "Minimal compatibility adaptation; deeper project personalization deferred",
+  "source_auto_update_policy": "Source checkout may update; installed copies stay pinned until reviewed"
+}
