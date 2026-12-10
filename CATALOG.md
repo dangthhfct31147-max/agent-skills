@@ -1,10 +1,10 @@
-# Danh mục skill lưu trữ
+# Archived skill catalogue
 
-Bản công khai ngày 10/12/2026 gồm 63 gói có giấy phép đi kèm. Một tên có thể xuất hiện nhiều lần nếu bản sao được lấy từ các phiên bản khác nhau. Hậu tố ở đường dẫn nhận diện phiên bản trong bản sao.
+The public snapshot dated December 10, 2026, contains 63 archive packages with accompanying licences. A skill name may appear more than once when the archive contains multiple variants. The directory suffix identifies the archived variant.
 
-Đọc manifest và các điều kiện của gói trước khi cài. Bản này đã thay một số giá trị riêng bằng nhãn trong dấu ngoặc vuông và có thể cần thiết lập lại đầu vào tương ứng.
+Read the manifest and requirements before installing a package. Bracketed placeholders mark redacted values. Supply the appropriate inputs for your own environment where needed.
 
-| Gói | Phiên bản bản sao | Giấy phép được lưu cùng gói |
+| Package | Archive variant | Accompanying licence |
 | --- | --- | --- |
 | [agents-sdk](archive/agents-sdk--5f285d07fea8/SKILL.md) | 5f285d07fea8 | Apache-2.0 · [LICENSE.txt](archive/agents-sdk--5f285d07fea8/LICENSE.txt) |
 | [ai-job-search](archive/ai-job-search--ad58c8c7d0fb/SKILL.md) | ad58c8c7d0fb | MIT · [LICENSE](archive/ai-job-search--ad58c8c7d0fb/LICENSE) |

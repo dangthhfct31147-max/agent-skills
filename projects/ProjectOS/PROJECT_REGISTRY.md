@@ -1,31 +1,31 @@
 # Project Registry
 
-## Quy ước
+## Conventions
 
-Đây là nguồn ghi nhận trạng thái dự án trong workspace hiện tại. Chỉ thay đổi theo xác nhận của người dùng. Không tự suy diễn trạng thái từ thời gian im lặng hoặc việc đọc tài liệu.
+This registry records project status in the current workspace. Change status only when the user confirms it. Elapsed time, silence, or viewing project material does not establish a new status.
 
-Danh mục chưa đầy đủ: chỉ đăng ký những dự án đã được nêu tên, không tự tạo dự án mẫu như dự án thật.
+The registry is incomplete. Register only projects that have been identified and omit fictional example projects from the live registry.
 
-## Cách cập nhật theo vòng đời
+## Lifecycle updates
 
-Áp dụng năm quy trình trong `README.md`. Registry chỉ lưu dự án đã được người dùng xác nhận; kết quả tìm kiếm chưa xác nhận được trình bày riêng dưới dạng ứng viên, không tự thêm vào danh mục chính.
+Apply the five workflows in `README.md`. The registry records projects confirmed by the user. Keep unconfirmed search results in a separate candidate list.
 
-Khi đăng ký hoặc cập nhật, chỉ bổ sung thông tin phù hợp với giai đoạn và thực sự đã biết:
+When registering or updating a project, record information that is known and relevant to its current stage:
 
-- Nhận diện: ID ổn định, tên sử dụng, tên khác đã biết và liên kết nguồn.
-- Trạng thái: trạng thái do người dùng xác nhận, ngày, nguồn và phạm vi xác minh. Hỗ trợ IDEA, PLANNING, ACTIVE, MAINTENANCE, PAUSED, BLOCKED, COMPLETED, CANCELLED.
-- Bắt đầu/tiếp tục: mục tiêu, đầu ra, tiêu chí hoàn thành, nguồn lực/deadline đã biết và next action cho ACTIVE.
-- Duy trì: cập nhật có ý nghĩa gần nhất, bằng chứng, rủi ro/phụ thuộc, quyết định và bước tiếp theo.
-- Tạm dừng: điểm dừng, việc dang dở, tài liệu then chốt, thời hạn hoặc vô thời hạn, điều kiện tiếp tục nếu có.
-- Kết thúc: ngày và quyết định đóng, COMPLETED hay CANCELLED, kết quả/bản cuối có bằng chứng, việc tồn đọng và liên kết bài học nếu có.
+- **Identity.** Stable ID, display name, known aliases, and source links.
+- **Status.** The status confirmed by the user, its date and source, and the scope of verification. Supported statuses are IDEA, PLANNING, ACTIVE, MAINTENANCE, PAUSED, BLOCKED, COMPLETED, and CANCELLED.
+- **Starting or resuming.** Objective, deliverable, completion criteria, known resources or deadlines, and a concrete next action for ACTIVE projects.
+- **Maintaining.** Latest meaningful update, evidence, risks and dependencies, decisions, and the next step.
+- **Pausing or recovering.** Stopping point, unfinished work, key documents, whether the pause has an end date, and any conditions for resuming.
+- **Closing or capturing lessons.** Date and closure decision, COMPLETED or CANCELLED status, evidenced outcome or final version, unresolved obligations, and a link to lessons if available.
 
-Thông tin chưa biết phải ghi rõ chưa xác định hoặc chưa xác minh; không tự tạo dữ kiện để điền đủ trường. Nếu có hồ sơ chi tiết, registry chỉ giữ tóm tắt và liên kết tới hồ sơ đó; không sao chép toàn bộ nội dung.
+Mark information as unknown or unverified when necessary. Leave fields open instead of inventing details. Where a fuller record exists, give a summary and link to it.
 
-Mọi thay đổi trạng thái cần xác nhận của người dùng. Một yêu cầu rõ ràng như “tạm dừng dự án X vô thời hạn và ghi lại” đã là xác nhận, không hỏi lại cùng quyết định. Quyền sửa hồ sơ không tự đồng nghĩa quyền quyết định trạng thái.
+The user must confirm every status change. A clear request such as “record that project X is paused indefinitely” already provides that confirmation. Permission to edit the record does not grant authority to decide a project's status.
 
-Mỗi cập nhật quan trọng phải thêm lịch sử gồm ngày, nội dung thay đổi, nguồn xác nhận/bằng chứng và phần còn chưa rõ nếu có. Việc cập nhật tài liệu quy trình không tính là tiến triển của các dự án được quản lý.
+For each material update, add a history entry with the date, change, confirmation source or evidence, and remaining unknowns. Updating the documentation workflow does not count as progress on the projects it tracks.
 
-## Xác nhận chung
+## Baseline confirmation
 
 [REDACTED_PRIVATE_REGISTRY_BASELINE]
 
@@ -33,6 +33,6 @@ Mỗi cập nhật quan trọng phải thêm lịch sử gồm ngày, nội dung
 
 [REDACTED_PRIVATE_PROJECT_RECORD]
 
-## Lịch sử cập nhật
+## Update history
 
 [REDACTED_PRIVATE_STATUS_HISTORY]

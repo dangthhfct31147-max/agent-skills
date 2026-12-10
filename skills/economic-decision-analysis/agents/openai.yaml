@@ -1,4 +1,4 @@
 interface:
-  display_name: "Phân tích quyết định kinh tế"
-  short_description: "So lựa chọn, cơ chế, phúc lợi và phân bổ"
-  default_prompt: "Dùng $economic-decision-analysis để so các phương án với hiện trạng."
+  display_name: "Economic decision analysis"
+  short_description: "Compare selection, mechanisms, benefits and allocation"
+  default_prompt: "Use $economic-decision-analysis to compare options against the current baseline."

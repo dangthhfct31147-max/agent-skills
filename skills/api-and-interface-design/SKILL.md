@@ -1,18 +1,18 @@
 ---
 name: api-and-interface-design
-description: 'Thiết kế hoặc sửa REST/GraphQL API và public interface: schema, lỗi, compatibility, validation và idempotency theo contract của dự án.'
+description: "Design or edit REST/GraphQL API and public interface: schema, errors, compatibility, validation and idempotency according to project contract."
 license: MIT
 ---
 
-# Thiết kế API và interface ổn định
+# Design stable API and interface
 
-Chuyển thể từ Addy Osmani. [Bản nguồn](references/upstream.md) có ví dụ contract, lỗi, pagination và idempotency; đọc phần phù hợp với tác vụ. Nguồn và SHA ở `origin.json`.
+Adapted from Addy Osmani. [Source version](references/upstream.md) has contract, error, pagination and idempotency examples; Read the section appropriate to the task. See the [upstream attribution and pinned source](../../README.md#sources).
 
-1. Đọc caller, schema, auth và contract hiện có. Chỉ rõ dữ liệu vào/ra, lỗi và hành vi công khai phải giữ trước khi triển khai.
-2. Giữ quy ước của dự án về tên trường, enum, lỗi và phân trang. Các lựa chọn camelCase, UPPER_SNAKE hoặc PATCH trong ví dụ là minh họa; đổi convention/API đang dùng cần mục tiêu migration rõ.
-3. Xác thực dữ liệu tại ranh giới tin cậy, kể cả phản hồi provider. Kiểm quyền và các invariant nghiệp vụ tại nơi cần bảo đảm chúng; dữ liệu đến từ database không tự chứng minh người gọi có quyền hoặc dữ liệu còn hợp lệ.
-4. Ưu tiên thay đổi tương thích. Nếu phải phá contract, xác định caller, lộ trình migration và cách kiểm. Với collection có thể tăng lớn, chọn giới hạn và cách phân trang theo nhu cầu.
-5. Với thao tác có side effect có thể bị retry, xác định cách xử lý trùng và trạng thái chưa biết. Nếu dùng idempotency key, key ổn định theo ý định; claim nguyên tử; kiểm payload; quy định request đang chạy và thời gian lưu theo đường retry thực tế. Không mặc định timeout đồng nghĩa side effect chưa xảy ra.
-6. Kiểm contract, lỗi, quyền truy cập và retry liên quan bằng kiểm tra sẵn có hoặc ca hồi quy cần thiết. Cập nhật tài liệu/API types tương ứng.
+1. Read existing caller, schema, auth and contract. Specify public input/output, errors, and behavior that must be kept before deployment.
+2. Keep project conventions on field names, enums, errors, and pagination. The camelCase, UPPER_SNAKE or PATCH options in the example are illustrative; Changing the convention/API you are using requires a clear migration target.
+3. Validate data at the trust boundary, including provider responses. Control authority and operational invariants where they need to be secured; Data coming from the database does not prove that the caller has authority or that the data is valid.
+4. Prioritize compatibility changes. If you have to break the contract, identify the caller, migration route and how to check. With collections that can grow large, choose limits and pagination according to needs.
+5. For operations with side effects that can be retried, determine how to handle duplicates and unknown states. If you use idempotency key, the key is stable as intended; atomic claim; check payload; Specifies that the request is running and the time saved according to the actual retry path. No default timeout means the side effect has not occurred.
+6. Check contracts, errors, access permissions and related retries using existing tests or required regression cases. Update documentation/API types accordingly.
 
-Tài liệu gốc mô tả nhiều trường hợp; chỉ áp dụng cơ chế cần cho phạm vi và rủi ro đang xử lý.
+The original document describes many cases; Only apply the necessary mechanism for the scope and risk being treated.

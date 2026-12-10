@@ -1,25 +1,25 @@
 ---
 name: agent-skill-maintenance
-description: Rà soát, cập nhật và dọn bộ skill hoặc hướng dẫn agent khi người dùng yêu cầu bảo trì môi trường Codex.
+description: "Review, update and clean up skill sets or agent instructions when users request maintenance of the Codex environment."
 ---
 
-# Bảo trì skill và hướng dẫn agent
+# Skill maintenance and agent instructions
 
-## Kiểm kê
+## Inventory
 
-Chạy `node scripts/inventory.mjs --help` tại thư mục skill để xem tham số. Script đọc metadata và SHA-256 của `SKILL.md`, xuất JSON về số lượng, tên trùng, manifest thiếu và liên kết lỗi; không sửa hay xóa skill, không gọi mạng hoặc đọc thông tin xác thực. `--output` chỉ ghi báo cáo tại đường dẫn đã chỉ định.
+Run `node scripts/inventory.mjs --help` in the skill folder to view parameters. Script reads metadata and SHA-256 of `SKILL.md`, JSON output for quantity, duplicate name, missing manifest, and error link; Do not edit or delete skills, call networks or read authentication information. `--output` writes reports only at the specified path.
 
-Đối chiếu danh mục trên đĩa với skill thực sự được host nạp nếu có công cụ liệt kê. Phân biệt skill người dùng, system và cache plugin. Chỉ ra khoảng trống cụ thể trước khi bổ sung repo mới.
+Compare the list on disk with the skill actually loaded by the host if there is a listing tool. Distinguish between user, system and plugin cache skills. Specify specific space before adding new repo.
 
-## Quyết định và thay đổi
+## Decisions and changes
 
-- Xác minh README/manifest upstream hiện tại, trạng thái deprecated, phụ thuộc và công cụ đang có. Danh sách tổng hợp chỉ là đầu mối.
-- Hai manifest giống nhau chưa chứng minh cả skill trùng: so cả script, reference và asset trước khi gỡ. Xem tham chiếu trước khi bỏ bản cũ hoặc alias.
-- Chỉ sửa/gỡ trong phạm vi người dùng giao; không tự ghi bộ nhớ, đổi model, thêm dịch vụ/provider hoặc chỉnh cache plugin. Để runtime/plugin manager quản lý phần của nó.
-- Với mục có căn cứ cần gỡ, lập manifest nguồn/đích/lý do và giữ bản khôi phục ngoài thư mục tự khám phá skill. Không ghi đè bản mới khi khôi phục.
+- Verify current upstream README/manifest, deprecated status, existing dependencies and tools. The comprehensive list is just a clue.
+- Two identical manifests do not prove duplicate skills: compare scripts, references and assets before removing. See references before removing old versions or aliases.
+- Only edit/remove within user assigned scope; Do not manually write memory, change models, add services/providers or edit plugin cache. Let the runtime/plugin manager manage its part.
+- For items that have grounds to be removed, create a source/target/reason manifest and keep the restored version outside the skill self-discovery folder. Do not overwrite the new version when restoring.
 
-## Kiểm tra và bàn giao
+## Inspection and handover
 
-Kiểm tra metadata, đường dẫn phụ thuộc, bản được host nạp và khả năng khôi phục. So sánh trước/sau với cùng phương pháp. Nếu cần đánh giá tĩnh sâu hơn, xem [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator); điểm tĩnh không chứng minh hiệu quả tác vụ.
+Check metadata, dependency paths, versions loaded by host, and restore capabilities. Compare before/after with the same method. If a more in-depth static evaluation is needed, see [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator); Static scores do not demonstrate task performance.
 
-Báo riêng: thay đổi đã áp dụng, phần cần mở lại ứng dụng và phần chưa kiểm chứng. Chỉ khẳng định cải thiện tốc độ/tỷ lệ thành công sau benchmark tác vụ đại diện, cùng model, công cụ, quyền và tiêu chí đạt.
+Separately report: changes have been applied, parts that need to be reopened, and parts that have not been verified. Only claims to improve speed/success rate after benchmarking representative tasks, same model, tools, permissions and pass criteria.

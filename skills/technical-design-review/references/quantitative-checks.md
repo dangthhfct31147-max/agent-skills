@@ -1,38 +1,38 @@
-# Kiểm định lượng cho thiết kế kỹ thuật
+# Quantitative testing for engineering design
 
-Đọc khi số liệu về tải, độ trễ, dung lượng hoặc chi phí có thể đổi phương án. Chọn các đại lượng liên quan; không biến mọi mục thành yêu cầu cho mọi dự án.
+Read when load, latency, capacity, or cost metrics may change. Select relevant quantities; don't make every item a requirement for every project.
 
-## Hồ sơ tính có thể kiểm lại
+## Checkable calculation records
 
-Với từng số quyết định, giữ: vị trí dùng trong kế hoạch → input và nguồn → đơn vị/kỳ/phạm vi → công thức → lệnh thực sự chạy và kết quả → giả định/giới hạn. Có thể dùng một bảng nhỏ hoặc JSON/CSV cùng script trong scratch. Số trong văn xuôi và bảng phải cùng cơ sở tính.
+For each decision number, keep: location used in the plan → input and source → unit/period/range → formula → command actually run and result → assumption/limitation. You can use a small table or JSON/CSV with script in scratch. Numbers in prose and tables must have the same basis of calculation.
 
-Input có thể là đo thực tế, dữ kiện do người dùng cấp, giới hạn được tài liệu hóa hoặc giả định. Ghi nhãn tương ứng; giá trị chưa biết giữ thành biến hoặc khoảng. Độ chính xác của kết quả phù hợp độ chắc chắn của input. Với công cụ cần môi trường riêng, dùng môi trường dự án đã cấu hình.
+Input can be actual measurements, user-supplied facts, documented limits, or assumptions. Corresponding labeling; unknown values ​​kept as variables or ranges. The accuracy of the result matches the certainty of the input. For tools that require a separate environment, use the configured project environment.
 
-Kiểm đơn vị, đổi đơn vị, dấu, mẫu số, khoảng thời gian và phạm vi trước khi tính. Phân biệt trung bình/đỉnh, logical/physical, request/job/message, byte/bit, decimal/binary và client/server khi chúng ảnh hưởng kết quả. Mỗi bảng so phương án dùng cùng định nghĩa.
+Check units, convert units, sign, denominator, time period and range before calculating. Distinguish between average/peak, logical/physical, request/job/message, byte/bit, decimal/binary, and client/server as they affect the results. Each alternative comparison table uses the same definition.
 
-## Chọn phép tính theo quyết định
+## Select decision calculation
 
-| Vấn đề | Phép kiểm có ích | Điểm cần làm rõ |
+| Problem | Useful test | Point to clarify |
 | --- | --- | --- |
-| Tải request/job | Số tác nhân × tần suất × số thao tác; baseline, peak và retry amplification | Người dùng hoạt động so với đăng ký; burst/synchronization; request phát sinh ở tầng nào |
-| Đồng thời/queue | Sức phục vụ, thời gian chiếm tài nguyên, queue growth và backlog recovery | `L = λW` chỉ mô tả trung bình trong điều kiện ổn định, cùng ranh giới và đơn vị; không chứng minh p95 hoặc chịu burst |
-| Độ trễ | Critical path và ngân sách cho network, queue, xử lý, provider; đo luồng đầu cuối khi có thể | Các bước tuần tự so với song song; warm/cold/cache; tổng các p95 thành phần không tự là p95 đầu cuối |
-| Lưu trữ | Tốc độ tạo dữ liệu × retention, rồi xét metadata/index/replica/backup và tăng trưởng | Dữ liệu trước/sau nén, vùng giữ bản sao, TTL/xóa thực tế, migration tạm thời |
-| Băng thông | Payload × tần suất × số người nhận, theo đúng chiều truyền và kỳ | Fan-out, retransmit, overhead, upload/download; giới hạn và tính phí ở ranh giới nào |
-| CPU | Throughput × CPU-time mỗi job cho nhu cầu core trung bình; chia mức sử dụng mục tiêu khi dự trù headroom | Dùng CPU-time đã đo, tách thời gian chờ I/O và elapsed time; đo burst, tranh chấp và giới hạn song song |
-| RAM/kết nối | Tài nguyên mỗi job × số job đồng thời, cộng phần nền và tài nguyên dùng chung | Payload cực trị, buffer/cache, per-process so với toàn máy; tránh tính trùng cache chung; quota chưa chứng minh năng lực thực |
-| Chi phí | Usage có đơn vị × đơn giá/tiers theo kỳ, cộng phần cố định và thành phần vận hành áp dụng | Theo region/date/currency; free quota, minimum, egress, storage, request, thuế/tài trợ khi thuộc phạm vi |
+| Request and job load | Number of agents × frequency × number of operations; baseline, peak and retry amplification | Active users vs subscriptions; burst/synchronization; At what level does the request arise? |
+| Concurrency/queue | Service capacity, resource occupancy time, queue growth and backlog recovery | `L = λW` only describes the average under steady state conditions, with the same boundaries and units; Does not demonstrate p95 or burst tolerance |
+| Latency | Critical path and budget for network, queue, process, provider; measure end-to-end flow when possible | Sequential versus parallel steps; warm/cold/cache; The sum of the nonself p95 components is the terminal p95 |
+| Archive | Data generation rate × retention, then consider metadata/index/replica/backup and growth | Data before/after compression, copy hold, TTL/actual clear, temporary migration |
+| Bandwidth | Payload × frequency × number of recipients, in correct transmission direction and period | Fan-out, retransmit, overhead, upload/download; Limit and charge at what boundaries |
+| CPU | Throughput × CPU-time per job for average core demand; divide the target usage level when estimating headroom | Use measured CPU-time, separate I/O wait time and elapsed time; Measure burst, contention and parallel limits |
+| Memory and connections | Resources per job × number of concurrent jobs, plus background and shared resources | Extreme payload, buffer/cache, per-process compared to the whole machine; avoid double counting of common caches; quota has not proven real capacity |
+| Cost | Usage has units × unit price/tiers per period, plus fixed component and applicable operating component | By region/date/currency; free quota, minimum, egress, storage, request, tax/funding when within scope |
 
-Phép tính cho biết hệ quả của mô hình đã chọn. Đối chiếu mô hình với luồng thực tế: batching/cache làm thay đổi số lượt; fan-out/retry có thể khuếch đại; queue chỉ dời thời điểm nếu lượng đến bền vững vượt sức phục vụ.
+The calculation shows the consequences of the selected model. Compare the model with the actual flow: batching/cache changes the number of turns; fan-out/retry can be amplified; The queue only moves if the sustained traffic exceeds the service capacity.
 
-## Kịch bản và ngưỡng đổi lựa chọn
+## Scenarios and thresholds for changing options
 
-Chọn kịch bản cơ sở và trạng thái xấu hợp lý dựa trên cơ chế. Xét cú sốc kết hợp khi các biến liên quan nhau; không gán xác suất từ số lượng kịch bản. Nếu chưa có giá hoặc hệ số đo được, trả công thức/khoảng và chỉ rõ dữ liệu cần thu.
+Choose a base scenario and a reasonable bad state based on the mechanism. Consider the combined shock when the variables are related; do not assign probability from the number of scenarios. If no price or measurable coefficient is available, provide the formula/range and specify the data to be obtained.
 
-Tính ngược ngưỡng vi phạm ràng buộc hoặc làm phương án khác tốt hơn. Nêu biến thay đổi, biến giữ nguyên và cơ sở tính; phân biệt phần trăm tương đối với điểm phần trăm. Kiểm lại phương án gần ngưỡng bằng input hoặc phép tính độc lập khi sai số có thể đảo quyết định.
+Recalculate the constraint violation threshold or do another better solution. State the variable that changes, the variable that remains the same and the basis for calculation; Distinguish relative percentages from percentage points. Check the solution near the threshold using input or independent calculations when errors can reverse the decision.
 
-## Kiểm độc lập và diễn giải
+## Independently tested and interpreted
 
-Tự lập ít nhất một phép tính quyết định từ yêu cầu và dữ liệu gốc, rồi mới so model tác giả. Chọn thêm boundary/counterexample phù hợp: tải bằng 0, giới hạn quota, burst, timeout/retry hoặc retention cực trị. Dùng công thức khác, trường hợp nhỏ tính trực tiếp hay kiểm ràng buộc từ đầu ra; import cùng helper không tạo phép kiểm độc lập.
+Independently make at least one decision calculation from the requirements and original data, then compare the author's model. Choose the appropriate boundary/counterexample: zero load, quota limit, burst, timeout/retry or extreme retention. Use another formula, in small cases calculate directly or check constraints from the output; import with helper does not create independent tests.
 
-Giữ đầu ra lệnh và phạm vi thực thi. `exit 0` xác nhận chương trình chạy thành công theo check của nó; đánh giá số và mô hình vẫn cần thực hiện. Các con số tính từ giả định là dự báo có điều kiện, không phải benchmark. Nêu hệ số nào cần đo trên provider hoặc thiết bị đích trước khi cam kết phụ thuộc.
+Holds command output and execution scope. `exit 0` confirms that the program runs successfully according to its check; Numerical evaluation and modeling still need to be done. The numbers calculated from assumptions are conditional forecasts, not benchmarks. Specify which coefficients need to be measured on the target provider or device before committing the dependency.

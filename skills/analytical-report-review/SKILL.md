@@ -1,51 +1,51 @@
 ---
 name: analytical-report-review
-description: Rà soát và cải thiện báo cáo phân tích khi sửa nhiều vòng ít tiến bộ, nhận phiếu chấm bên ngoài hoặc có bất đồng giữa agent; kiểm luận điểm quyết định, so bản cùng đầu vào và phân xử bằng chứng.
+description: "Review and improve analysis reports when editing multiple rounds with little progress, receiving external scoring sheets, or having disagreements between agents; Review the decision, compare it with the input, and judge the evidence."
 ---
 
-# Cải thiện báo cáo và phân xử đánh giá
+# Improve review reporting and arbitration
 
-Dùng cho báo cáo phân tích hoặc tư vấn có khuyến nghị. Sửa câu chữ nhỏ đã rõ không cần chạy toàn bộ. Quy tắc cuộc thi, rubric chính thức và phạm vi người dùng giao được ưu tiên. Không tự đổi model, quyền, rubric hoặc mở subagent.
+Used for analytical or consulting reports with recommendations. Edit small sentences clearly without having to run the whole thing. Contest rules, official rubrics and user assigned scope take precedence. Do not manually change models, permissions, rubrics or open subagent.
 
-## 1. Chốt đối tượng cần kiểm
+## 1. Pin the object to be checked
 
-Ghi bản báo cáo/file hoặc hash, đề và rubric được phép, bộ dữ liệu, thời hạn, giới hạn đầu ra và câu hỏi quyết định. Phiếu chấm phải gắn với đúng bản đã đọc; không chuyển điểm của bản cũ sang bản sửa. Phân biệt điểm chính thức, điểm mô phỏng và nhận xét chưa kiểm. Khi nguồn không công bố trọng số, ghi rõ mọi trọng số tự chọn.
+Records the report/file or hash, allowed topics and rubrics, data sets, deadlines, output limits and decision questions. The marking sheet must be attached to the correct version read; Do not transfer scores from the old version to the revised version. Distinguish between official scores, simulated scores and unchecked comments. When the source does not publish weights, clearly state any optional weights.
 
-Mỗi điểm tổng ghi bản/file hoặc hash, người chấm/ngữ cảnh, ngày và thang/trọng số. Reviewer ghi đã đọc báo cáo/phụ lục nào, trang nào và phần chưa truy cập. Chưa đọc đủ bộ cần chấm thì không cho điểm toàn bài; chỉ nhận xét phần đã đọc. Với phiếu ngoài đã cho điểm khi chưa đọc, giữ phiếu làm lịch sử nhưng đánh dấu điểm không đủ căn cứ, vẫn kiểm từng nhận xét có thể kiểm độc lập. Cùng model không đồng nghĩa cùng ngữ cảnh; muốn gọi độc lập phải có nguồn gốc phiên reviewer tách khỏi tác giả, không fork/resume người giải hoặc cấp điểm kỳ vọng. Thiếu hồ sơ thì ghi chưa xác minh độc lập, không kết luận tự chấm chỉ từ lời tổng hợp của tác giả.
+Each score records the record/file or hash, rater/context, date and scale/weight. The reviewer records which reports/appendixes have been read, which pages and sections have not been accessed. If you have not read all the parts that need to be graded, you will not be graded on the entire essay; Only comment on the part you have read. For external votes that have been scored without reading them, keep the votes as history but mark the score as not having enough basis, still check each comment that can be checked independently. Same model does not mean same context; If you want to call it independent, you must have a reviewer session source separate from the author, not fork/resume the solver or give expected scores. If there is a lack of records, it is written that it has not been independently verified, and there is no conclusion to judge based on the author's summary.
 
-## 2. Tìm nút thắt trước khi sửa
+## 2. Find the knot before repairing
 
-Đọc khuyến nghị và bằng chứng quyết định trước bố cục. Kiểm phương án mốc, đối chứng mạnh nhất, điều kiện khả thi, chi phí cơ hội, hiệu lực đồng thời của các giả định và phép tính xếp hạng. Chọn tối đa ba vấn đề có thể đổi lựa chọn hoặc mất điểm đáng kể. Mỗi vấn đề ghi: vị trí → dữ kiện thiếu/sai → phép kiểm phân xử → đầu ra cần đổi. Nếu chỉ thiếu tính toán hoặc dữ liệu, xử lý đúng phần đó trước khi viết lại.
+Read recommendations and evidence before deciding on the layout. Check benchmark options, strongest controls, feasibility conditions, opportunity costs, concurrent validity of assumptions and ranking calculations. Selecting up to three problems may result in a change of choice or a significant loss of points. Each problem records: location → missing/wrong data → arbitration test → output to be changed. If only calculations or data are missing, properly handle that before rewriting.
 
-Giữ bản tốt nhất làm mốc. Sau mỗi vòng ghi phần đã sửa, bằng chứng mới, vấn đề đã đóng/còn mở và hồi quy. Xuất PDF đúng, hash khớp và số học đúng không tự chứng minh khuyến nghị tốt hoặc điểm cao hơn. Chứng minh hình thức chỉ bảo đảm mệnh đề đã mã hóa; không chứng nhận bản đồ, quy tắc hay input. Chỉ bổ sung phép chứng minh khi nghĩa vụ đó có thể đổi quyết định hoặc người dùng đã yêu cầu; không dùng như thay thế cho kiểm giả định.
+Keep the best copy as a reference. After each round, record the corrected parts, new evidence, closed/open problems, and regressions. Correct PDF output, matching hashes, and correct arithmetic do not by themselves justify a good recommendation or a higher score. Formal proofs only guarantee the encoded proposition; does not endorse maps, rules or inputs. Only add proof when the obligation is reversible or the user has requested it; Do not use as a substitute for presumptive testing.
 
-## 3. Xử lý nhận xét trái chiều
+## 3. Handling mixed comments
 
-Tách mỗi ý của reviewer thành mệnh đề có thể kiểm. Với từng ý, mở đúng câu/bảng của bản bị chấm và nguồn gốc liên quan; tự suy ra phép kiểm trước khi đọc kết luận của bên khác nếu khả thi. Ghi kết quả:
+Separate each reviewer's idea into a testable statement. For each idea, open the correct sentence/table of the marked version and the relevant source; infer your own test before reading the other party's conclusion if feasible. Record results:
 
-- `SUPPORTED`: chứng cứ hỗ trợ nhận xét; sửa và kiểm lại tác động.
-- `PARTLY_SUPPORTED`: chỉ đúng một phần; giữ phần đúng và chỉ ra phần vượt chứng cứ.
-- `REFUTED`: có phản chứng cụ thể từ đúng phiên bản, kèm locator/phép tính.
-- `UNRESOLVED`: thiếu dữ liệu hoặc cách hiểu chưa thể phân xử; chỉ rõ phép kiểm còn thiếu.
+- `SUPPORTED`: evidence supporting comment; Edit and check the effects.
+- `PARTLY_SUPPORTED`: only partially correct; keep the correct part and point out the part that exceeds the evidence.
+- `REFUTED`: has specific counter-evidence from the correct version, with locator/calculation.
+- `UNRESOLVED`: missing data or interpretation cannot be arbitrated; Specify the missing test.
 
-Độ nặng của lỗi cần gắn với ảnh hưởng đến lựa chọn/rubric. Một phản ví dụ bác được tuyên bố phổ quát nhưng không chứng minh toàn bộ phương án khác tối ưu. Không bác toàn bộ phiếu vì một ý sai; không nhận toàn bộ phiếu vì nhiều agent đồng ý. Không quy kết động cơ, dùng nhãn “vu khống”/“bịa đặt” hay đánh giá năng lực model thay cho kiểm nội dung. Khi nguồn không đủ, nói chưa kiểm được.
+The severity of the error should be associated with the impact on the selection/rubric. A counterexample is claimed to be universal but does not prove that all other alternatives are optimal. Do not reject the entire vote because of one wrong idea; Do not accept all votes because many agents agree. Do not attribute motives, use the label "slander"/"fabrication" or evaluate the model's capabilities instead of checking the content. When the source is not enough, it is said that it cannot be tested.
 
-Kết thúc phân xử bằng các ý còn đúng, bị bác và chưa giải quyết; không suy việc bác một lỗi thành bác cả phiếu. Tách nhãn động cơ của bất kỳ bên nào khỏi mệnh đề cần kiểm. Ý kiến người dùng không được coi là chứng cứ, nhưng skill không ghi đè chỉ thị hiện hành của họ.
+End of arbitration with correct, rejected and unresolved opinions; Do not consider rejecting one error as rejecting the whole vote. Separate the motive label of any party from the clause under test. User opinions are not considered evidence, but skills do not override their current directives.
 
-## 4. Thoát vòng sửa không tiến bộ
+## 4. Exiting without progress
 
-Trước khi tiếp tục hoặc tạo phiên bản mới, đọc fix-log/CHANGELOG hoặc checkpoint gần nhất của chuỗi. Giữ bản tốt nhất, số vòng thực chất đã dùng, quyền vòng thêm, nút thắt còn mở và phép kiểm kế tiếp trong bản bàn giao hiện có. Nếu thiếu số vòng, ghi chưa xác định và tìm hồ sơ liên quan; không đoán bằng số phiên bản, không tự đặt lại về 0. Sửa chính tả nhỏ không phải vòng cải thiện nội dung; file đã khóa thay đổi vẫn cần manifest mới theo quy trình dự án.
+Before continuing or creating a new instance, read the thread's most recent fix-log/CHANGELOG or checkpoint. Keep the best version, the actual number of rounds used, the right to additional rounds, open knots and the next check in the existing handover. If the round number is missing, write it as unknown and find relevant records; don't guess by version number, don't reset to 0. Minor spelling corrections are not content improvement rounds; Changed locked files still need a new manifest according to the project process.
 
-Trước phép tìm kiếm/tính toán dài, đo một mẫu nhỏ và ước lượng tổng thời gian. Nếu không vừa ngân sách, thu hẹp miền hoặc đổi cách tính trước chạy; nếu chạy dài, ghi ngay kết quả tạm có ích và giới hạn vào hồ sơ làm việc hiện có. Không tạo bộ file khung rỗng chỉ để chứng tỏ tiến độ.
+Before a long search/calculation, measure a small sample and estimate the total time. If it doesn't fit the budget, narrow the domain or change the way you calculate before running; If it runs for a long time, immediately record temporary and limited useful results in your existing working records. Don't create an empty skeleton file just to demonstrate progress.
 
-Nếu hai vòng sửa liên tiếp không đóng được vấn đề trọng yếu hoặc có cùng lỗi quay lại, dừng vá văn bản. Kiểm lại mô hình từ đề/dữ liệu gốc, tách phần đã tái lập khỏi phần chỉ kế thừa. Nếu một cách hiểu có thể đảo thứ hạng, tính các phương án còn khả thi dưới cùng cách hiểu; thêm disclaimer không thay được phép so còn thiếu. Chưa tính được thì hạ mức cam kết và nêu chính xác quyết định nào bị chặn.
+If two consecutive rounds of editing fail to close the critical issue or return to the same error, stop patching the text. Review the model from the original topic/data, separating the reconstructed part from the inherited part. If one interpretation can reverse the ranking, calculate the remaining feasible options under the same interpretation; Adding a disclaimer cannot replace the missing comparison. If it cannot be calculated, then lower the commitment level and state exactly which decisions are blocked.
 
-Khi được phép dùng reviewer/solver riêng, giao một lần xây lại hoặc kiểm phản ví dụ trong ngữ cảnh mới: cùng đề, dữ liệu, công cụ, giới hạn, ngân sách và rubric, không đưa bài cũ/điểm kỳ vọng trước lần giải đầu. Agent chính tự làm được phần kiểm mà không cần dispatch. Sau đó mới so với mốc. Trần vòng của dự án tính xuyên chat, đổi tên phiên bản và client; đổi phiên không tự đặt lại trần. Nếu người dùng đã chỉ định vòng thêm, thực hiện phạm vi đó và ghi quyền đã cấp.
+When allowed to use a separate reviewer/solver, give one attempt to rebuild or review the example in a new context: same problem, data, tools, limits, budget and rubric, do not give old problems/expected scores before the first solution. The main agent can do the checking on its own without needing dispatch. Then compare to the benchmark. Ceiling the project's roundabout features through chat, renaming versions and clients; Changing sessions does not automatically reset the ceiling. If the user has specified an extra round, execute that scope and write the granted permission.
 
-## 5. Chọn bản và dừng
+## 5. Select version and stop
 
-So hai bản trên cùng input, kỳ, đơn vị, mẫu số, quy tắc khả thi và tập file được chấm. Tách hai câu hỏi: phương án nào tốt hơn về quyết định và tài liệu nào giải thích tốt hơn. So gói bản địa chỉ có giá trị mô tả khi đầu vào khác nhau.
+Compare the above two versions with the same input, period, unit, denominator, feasible rule and graded file set. Separate the two questions: which option is better in terms of decision and which document explains better. So the native package only has a descriptive value when the input is different.
 
-Chỉ giữ thay đổi có lợi đã chỉ ra hoặc cần sửa lỗi xác minh; không tăng phụ lục chỉ để trông đầy đủ. Không hứa điểm mục tiêu. Dừng khi đạt yêu cầu đã giao, hết trần hoặc phép kiểm tiếp theo không giải quyết được ẩn số quyết định. Bàn giao bản tốt nhất, bằng chứng, giới hạn và bước có thể phân xử tiếp. Báo thời gian/token thực đo nếu có; nếu không có telemetry thì ghi chưa đo, không suy từ số phiên.
+Keep only indicated beneficial changes or need to correct verification errors; don't increase the appendix just to look complete. No target score promised. Stop when the assigned requirements are met, the ceiling is exhausted, or the next test cannot resolve the decision unknown. Hand over the best version, evidence, limitations and possible next adjudication steps. Report actual measurement time/token if any; If there is no telemetry, the record is not measured and cannot be inferred from the number of sessions.
 
-Một lần thắng cho thấy ứng viên/luồng đó hiệu quả trong ca đã quan sát. Chỉ khuyến nghị đổi mặc định model sau so sánh đại diện có kiểm soát; không suy từ tên model tự khai trong transcript.
+A win indicates that candidate/stream was effective in the observed shift. Changing the model default is recommended only after a controlled representative comparison; Do not infer from the self-declared model name in the transcript.

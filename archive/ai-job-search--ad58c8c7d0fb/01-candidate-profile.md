@@ -1,38 +1,17 @@
-# Hồ sơ có nguồn
+# Sourced profile
 
-Mẫu dữ liệu: [assets/profile.template.json](assets/profile.template.json).
-Định hướng cá nhân: [assets/user-context.json](assets/user-context.json), có mốc
-ngày và nguồn người dùng xác nhận. Dùng làm bối cảnh cho mẫu, không thay hồ sơ.
-`active_profile.path` trong bối cảnh dẫn tới hồ sơ riêng có nguồn ảnh, thành
-tích và bảng điểm. Ưu tiên sửa đổi người dùng đã xác nhận. [REDACTED_ACADEMIC_RECORD]. Không
-coi điểm chưa có là 0, tự tính GPA tổng hoặc đổi Ngoại ngữ 1 thành IELTS/CEFR.
-Đọc hồ sơ hiện có trước; giữ mọi sửa đổi mới hơn của người dùng. Chưa có hồ sơ
-thì cho phép nhập từ CV được chỉ định, thông tin dán vào chat hoặc vài câu hỏi.
-Không chạy /setup của Claude và không bắt người dùng hoàn thành toàn bộ hồ sơ
-để làm một việc nhỏ.
+Sample data: [assets/profile.template.json](assets/profile.template.json). Personal orientation: [assets/user-context.json](assets/user-context.json), with date and user confirmation. Use as a background for the template, do not replace the profile. `active_profile.path` in context leads to a separate profile with photo feed, achievements and scoreboard. Prioritize modifications by confirmed users. [REDACTED_ACADEMIC_RECORD]. Do not consider the missing score as 0, calculate the total GPA yourself or change Foreign Language 1 to IELTS/CEFR. Read existing records first; keep any newer user modifications. If you don't have a profile, you can import from the specified CV, information pasted into chat or a few questions. Don't run Claude's /setup and don't force the user to complete an entire profile to do one small thing.
 
-Tách bốn loại:
-- Người dùng xác nhận: có thể đưa vào CV theo phạm vi được phép.
-- Có tài liệu/repo hỗ trợ nhưng chưa rõ vai trò cá nhân: đầu mối cần xác nhận.
-- Suy luận: chỉ dùng như câu hỏi/gợi ý, không viết thành thành tích.
-- Chưa biết: null hoặc danh sách chưa xác định, không biến thành 0 hay “không có”.
+Separate four types:
+- User confirms: can be included in CV within the allowed scope.
+- There is supporting documentation/repo but individual role is unclear: contact needs confirmation.
+- Inference: only used as questions/suggestions, not written as achievements.
+- Unknown: null or undefined list, not converted to 0 or “not available”.
 
-Mỗi claim quan trọng cần source, vai trò của người dùng, thời gian và kết quả.
-Với dự án do AI hỗ trợ, phân biệt phần người dùng thiết kế/thực hiện, phần
-agent hỗ trợ và phần đã được triển khai/kiểm chứng. Không biến test qua,
-benchmark công khai hoặc demo thành kết quả sản phẩm/người dùng thật.
+Each important claim needs source, user role, time and result. For AI-powered projects, distinguish between the user-designed/implemented part, the agent-supported part, and the deployed/tested part. Do not turn past tests, public benchmarks or demos into real product/user results.
 
-Bối cảnh đã biết có các dự án Glucose_Care, LIFE RPG và Klyfaro/FolderFlow.
-Chúng là đầu mối portfolio, không chứng minh chức danh, kinh nghiệm làm thuê,
-quyền sở hữu độc lập hay năng lực chuyên môn cụ thể. Chỉ đọc repo/tài liệu tương
-ứng khi tác vụ cho phép; không tự công khai mã, dữ liệu sức khỏe, ảnh hoặc bí mật.
+The known context includes the Glucose_Care, LIFE RPG, and Klyfaro/FolderFlow projects. They are portfolio clues, not proof of title, employment experience, independent ownership, or specific expertise. Only read the corresponding repo/documentation when the task allows it; Do not make your code, health data, photos, or secrets publicly available.
 
-Phân biệt current_education, planned_study và career_goal trong user-context.
-Dự định học AI tại [REDACTED_UNIVERSITY] không phải bằng chứng đã trúng tuyển, đang học tại [REDACTED_UNIVERSITY],
-đã có bằng hoặc có quyền làm việc tại [REDACTED_TARGET_MARKET]. Không tự đặt tên chính thức
-của chương trình, năm nhập học/tốt nghiệp hoặc học bổng. Khi tình trạng học tập
-cần được cập nhật, hỏi thông tin thay đổi thay vì suy theo thời gian đã trôi qua.
+Distinguishing current_education, planned_study and career_goal in user-context. Plan to study AI at [REDACTED_UNIVERSITY] is not proof of having been admitted or studying at [REDACTED_UNIVERSITY], has a degree or has the right to work at [REDACTED_TARGET_MARKET]. Do not give yourself the official name of the program, year of admission/graduation or scholarship. When academic status needs to be updated, ask for information about changes rather than inferring the passage of time.
 
-Ngôn ngữ trao đổi là tiếng Việt; trình độ làm việc bằng ngoại ngữ, vai trò nghề
-nghiệp cụ thể, lịch bắt đầu, remote/onsite, khả năng di chuyển và kỳ vọng lương
-vẫn cần xác nhận. Mục tiêu đã chốt trong user-context không cần hỏi lại.
+Communication language is Vietnamese; Foreign language work qualifications, specific career role, starting schedule, remote/onsite, mobility and salary expectations still need to be confirmed. The target is locked in the user-context and does not need to be asked again.

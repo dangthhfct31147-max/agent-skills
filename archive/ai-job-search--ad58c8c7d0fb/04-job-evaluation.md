@@ -1,54 +1,25 @@
-# Đánh giá phù hợp và xếp hạng
+# Match reviews and ratings
 
-## Chọn đúng giai đoạn
+## Choose the right stage
 
-Đọc current_education và career_goal trong user-context trước khi lọc tin.
-Tách cơ hội có thể theo đuổi hiện tại, cơ hội trong giai đoạn đại học nếu kế
-hoạch thành hiện thực, và mục tiêu việc làm sau tốt nghiệp. Với câu hỏi lộ
-trình dài hạn, không đánh mọi vị trí tương lai là không phù hợp chỉ vì chưa có
-bằng; nêu điều kiện cần đạt và thời điểm. Với tìm việc ngay, kiểm yêu cầu thật
-của từng tin, không mặc định học sinh đã đủ điều kiện thực tập đại học.
+Read current_education and career_goal in user-context before filtering messages. Separate opportunities that can be pursued now, opportunities during college if the plan comes true, and employment goals after graduation. With the long-term roadmap question, it is not appropriate to consider every future position just because you do not have a degree yet; State the conditions to be met and the time. With instant job search, check the actual requirements of each post, do not assume that students are eligible for college internships.
 
-Ưu tiên việc làm tại [REDACTED_TARGET_MARKET] theo mục tiêu đã xác nhận. Thực tập, nghiên
-cứu hoặc dự án là bước chuẩn bị khi phù hợp, không tự đổi mục tiêu chính sang
-thực tập. Không mặc định quốc tịch, độ tuổi, visa hoặc quyền làm việc. Khi tác
-vụ cần điều kiện học tập/làm việc tại [REDACTED_TARGET_MARKET], kiểm nguồn chính thức hiện
-hành của [REDACTED_UNIVERSITY] và cơ quan có thẩm quyền như MOM/ICA; không lưu điều kiện pháp lý,
-mức lương visa hoặc hạn tuyển sinh thành hằng số trong skill.
+Priority for jobs at [REDACTED_TARGET_MARKET] according to confirmed target. Internship, research or project is a preparatory step when appropriate, do not change the main goal to internship. Do not assume nationality, age, visa or work authorization. When the task requires learning/working conditions at [REDACTED_TARGET_MARKET], check the current official source of [REDACTED_UNIVERSITY] and competent authorities such as MOM/ICA; Do not save legal conditions, visa salaries or enrollment deadlines as constants in skills.
 
-## Kiểm điều kiện trước
+## Check the precondition
 
-Ghi riêng yêu cầu công việc và dữ kiện ứng viên: địa điểm, giờ làm, thời gian
-bắt đầu, ngôn ngữ, bằng cấp/chứng chỉ, quyền làm việc, sponsorship/clearance.
-Chỉ đánh fail khi có xung đột đã xác minh; hồ sơ thiếu là chưa xác minh.
-Không suy quốc tịch từ tên/ngôn ngữ hoặc suy một loại visa không được ứng tuyển.
-Nếu cần giải thích pháp lý, kiểm nguồn chính thức hiện hành cho đúng quốc gia,
-chương trình và vị trí; không coi trang công ty chung là bảo đảm cho mọi vai trò.
+Separately record job requirements and candidate information: location, working hours, starting time, language, degree/certificate, right to work, sponsorship/clearance. Only fail when there is a verified conflict; Missing records are unverified. Do not infer nationality from name/language or infer a visa type that cannot be applied for. If legal interpretation is needed, check the current official source for the correct country, program and location; Don't consider a generic company page a guarantee for every role.
 
-## So yêu cầu với bằng chứng
+## Compare claim with evidence
 
-Dùng các chiều kỹ năng, kinh nghiệm, môi trường làm việc, logistics và hướng
-nghề nghiệp. Với mỗi chiều, nêu yêu cầu bắt buộc/ưu tiên, bằng chứng phù hợp,
-khoảng thiếu và điều chưa biết. Khi người dùng chưa cung cấp hồ sơ, chỉ đánh
-giá JD và chuẩn bị câu hỏi; chưa kết luận điểm phù hợp cá nhân.
+Use the dimensions of skills, experience, working environment, logistics and career direction. For each dimension, state the required/priority requirements, relevant evidence, gaps and unknowns. When the user has not provided a profile, only evaluate the JD and prepare questions; Personal suitability points have not yet been concluded.
 
-Mặc định đánh giá định tính rõ lý do. Nếu được yêu cầu chấm điểm, thống nhất
-thang/trọng số theo mục tiêu; công khai dữ kiện thiếu và không biến điểm thành
-xác suất được tuyển hoặc điểm ATS có thể bảo đảm. Điều kiện loại trừ đã xác nhận
-đứng ngoài điểm tổng; không lấy điểm cao bù quyền làm việc hoặc lịch không khớp.
+Default qualitative assessment with clear reason. If required to grade, agree on scale/weight according to goals; disclosing missing data and not translating the score into a probability of admission or a guaranteed ATS score. Confirmed exclusion conditions stand outside the total score; Do not use high scores to compensate for work rights or mismatched schedules.
 
-Với nhiều tin, dùng cùng tiêu chí, loại trùng theo URL chuẩn/requisition ID,
-đối chiếu còn mở và hạn nộp, ghi thời điểm kiểm. Tin không truy cập được là chưa
-đọc được, không tự đánh expired. Cùng công ty và chức danh có thể là hai tin khác.
+For multiple messages, use the same criteria, type duplicates by standard URL/requisition ID, compare open and submission deadlines, record check date. Messages that are inaccessible are unreadable and cannot be automatically expired. Same company and title could be two different news.
 
-## Đầu ra
+## Output
 
-Khuyến nghị trước: nên theo đuổi, theo đuổi có điều kiện, cần thêm dữ kiện hoặc
-không phù hợp hiện tại. Kèm bảng yêu cầu ↔ bằng chứng, ba khoảng thiếu trọng
-yếu khi có, nguồn JD và bước tiếp theo trong phạm vi đã giao.
+Prior recommendation: should be pursued, pursued with conditions, needs more data, or not currently suitable. Attach request table ↔ evidence, three material gaps when available, JD source and next step within the assigned scope.
 
-Kế hoạch học bù dựa trên gap thật của các tin đã đọc, mức lặp và tính bắt buộc.
-Tận dụng dự án/tài nguyên hiện có; phân biệt ước tính thời gian với kết quả đã
-đo. Tìm nguồn học hiện hành khi đưa khuyến nghị, không mặc định mua khóa học.
-Lương chỉ so khi có quốc gia, currency, kỳ trả và nguồn; phân biệt gross/net,
-base/total và số công bố/ước lượng. Không mang baseline lương Đan Mạch sang nơi khác.
+Compensation plan based on actual gap of read messages, repetition level and necessity. Leverage existing projects/resources; Distinguish time estimates from measured results. Look for current learning sources when making recommendations, do not default to purchasing the course. Salary is only compared with country, currency, pay period and source; Distinguish between gross/net, base/total and published/estimated numbers. Do not carry your Danish salary baseline elsewhere.

@@ -1,49 +1,43 @@
-# Hướng dẫn xuất nội dung tiếng Việt (Vietnamese)
+# Vietnamese output guidelines
 
-Tệp này cung cấp hướng dẫn dành riêng cho tiếng Việt khi tạo nội dung đồ thị tri thức.
+Use these conventions when generating knowledge graph content in Vietnamese.
 
-## Quy ước đặt thẻ
+## Tag conventions
 
-Dùng thẻ tiếng Việt hoặc thuật ngữ kỹ thuật tiếng Anh phổ biến:
+Use Vietnamese tags or familiar English technical terms. Keep widely recognised terms such as `middleware` and `api-handler` in English.
 
-| Mẫu | Thẻ gợi ý |
-|---------|---------|
-| Tệp điểm vào | `điểm-vào`, `barrel`, `exports` hoặc `entry-point` |
-| Hàm tiện ích | `tiện-ích`, `helpers`, `utility` |
-| Trình xử lý API | `api-handler`, `controller`, `endpoint` |
-| Mô hình dữ liệu | `mô-hình-dữ-liệu`, `entity`, `schema` hoặc `data-model` |
-| Tệp kiểm thử | `kiểm-thử`, `unit-test`, `test` |
-| Tệp cấu hình | `cấu-hình`, `build-system`, `configuration` |
-| Hạ tầng | `hạ-tầng`, `deployment`, `infrastructure` |
-| Tài liệu | `tài-liệu`, `guide`, `documentation` |
+| Pattern | Suggested tags |
+| --- | --- |
+| Entry point | `điểm-vào`, `barrel`, `exports`, `entry-point` |
+| Utility function | `tiện-ích`, `helpers`, `utility` |
+| API handler | `api-handler`, `controller`, `endpoint` |
+| Data model | `mô-hình-dữ-liệu`, `entity`, `schema`, `data-model` |
+| Test file | `kiểm-thử`, `unit-test`, `test` |
+| Configuration | `cấu-hình`, `build-system`, `configuration` |
+| Infrastructure | `hạ-tầng`, `deployment`, `infrastructure` |
+| Documentation | `tài-liệu`, `guide`, `documentation` |
 
-**Chiến lược kết hợp:** giữ nguyên tiếng Anh cho thuật ngữ kỹ thuật phổ biến (`middleware`, `api-handler`...); có thể dùng tiếng Việt cho các thẻ mang tính mô tả.
+## Summary style
 
-## Phong cách tóm tắt
+Write one or two sentences in Vietnamese. Describe the purpose and role of the file, use the active voice, and avoid repeating the filename.
 
-Viết tóm tắt 1-2 câu bằng tiếng Việt:
-- Mô tả **mục đích** và **vai trò** của tệp
-- Dùng câu chủ động ("Cung cấp...", "Xử lý...", "Quản lý...")
-- Tránh lặp lại tên tệp
+- Strong example in the target locale: "Cung cấp các hàm tiện ích định dạng ngày và làm sạch chuỗi được dùng trong toàn bộ tầng API."
+- Weak example in the target locale: "Tệp utils chứa các hàm tiện ích."
 
-**Ví dụ:**
-- Tốt: "Cung cấp các hàm tiện ích định dạng ngày và làm sạch chuỗi được dùng trong toàn bộ tầng API."
-- Chưa tốt: "Tệp utils chứa các hàm tiện ích."
+## Technical terms
 
-## Thuật ngữ kỹ thuật
+Keep the following terms in English where there is no established translation.
 
-Giữ nguyên tiếng Anh cho các thuật ngữ sau (khi không có bản dịch chuẩn):
 - `middleware`, `hook`, `barrel`, `entry-point`
 - `ORM`, `REST API`, `CI/CD`, `CRUD`
 - `singleton`, `factory`, `observer`
 - `interceptor`, `guard`
 
-## Tên tầng
+## Layer names
 
-Dùng tên tầng tiếng Việt:
+Use the following Vietnamese labels, or follow the team's English naming convention.
+
 - `Tầng API`, `Tầng dịch vụ`, `Tầng dữ liệu`, `Tầng giao diện`
 - `Hạ tầng`, `Cấu hình`, `Tài liệu`
 - `Tầng tiện ích`, `Tầng middleware`, `Tầng kiểm thử`
-
-Hoặc giữ nguyên tiếng Anh (theo quy ước của nhóm):
 - `API Layer`, `Service Layer`, `Data Layer`

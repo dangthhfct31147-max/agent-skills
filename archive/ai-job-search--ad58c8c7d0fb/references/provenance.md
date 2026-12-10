@@ -1,34 +1,17 @@
-# Nguồn và bản chuyển đổi
+# Source and adaptation
 
 - Upstream: https://github.com/ai-job-search-dev/ai-job-search
-- Commit đã kiểm: `83c788d779b74522bb346145ef675b984bf2d3f7`, nhánh master.
-- Skill gốc: `.claude/skills/job-application-assistant`; framework_version gốc 1.3.7.
-- Giấy phép MIT, Copyright (c) 2026 Mads Lorentzen; giữ nguyên tại [LICENSE](../LICENSE).
-- Cá nhân hóa cho Codex ngày 30/10/2026 theo yêu cầu người dùng.
+- Commit checked: `83c788d779b74522bb346145ef675b984bf2d3f7`, master branch.
+- Original Skill: `.claude/skills/job-application-assistant`; original framework_version 1.3.7.
+- MIT License, Copyright (c) 2026 Mads Lorentzen; stay the same [LICENSE](../LICENSE).
+- Personalization for Codex October 30, 2026 according to user request.
 
-Giữ ý chính: hồ sơ có nguồn, đánh giá phù hợp, CV/thư theo JD, kiểm bản xuất,
-phỏng vấn STAR và tracker phân biệt soạn/gửi. Chuyển các file 01–09 sang hướng
-dẫn Codex, bỏ allowed-tools/framework_version kiểu Claude, đường dẫn .claude
-và các slash command bắt buộc. Không nhập permission, hook, agent hay cấu hình
-Claude vào Codex.
+Keep the main idea: profile with source, appropriate assessment, CV/letter according to JD, export proof check, STAR interview and tracker to distinguish between writing/sending. Converted files 01–09 to Codex manual, removing allowed-tools/framework_version type Claude, .claude path and required slash commands. Do not import permissions, hooks, agents, or Claude configuration into the Codex.
 
-Dùng ngôn ngữ trao đổi tiếng Việt và cách phối hợp đã được xác nhận. Cập nhật
-[REDACTED_PERSONAL_CONTEXT].
-Giữ kế hoạch học tương lai tách khỏi tình trạng nhập học hiện tại. Thông tin
-cá nhân chi tiết, vai trò cụ thể và năng lực ngoại ngữ chưa biết vẫn để mở.
-Không giữ mặc định Đan Mạch, DKK, cấm relocation, CV đúng 2 trang hoặc LaTeX.
-Không coi thiếu hồ sơ là thất bại điều kiện tuyển dụng. Không gắn trắc nghiệm
-tâm lý hoặc tự công khai dữ liệu của dự án cá nhân.
+Use Vietnamese communication language and confirmed coordination method. Update [REDACTED_PERSONAL_CONTEXT]. Keep your future study plans separate from your current admission status. Detailed personal information, specific roles and unknown foreign language abilities are still open. Do not keep the default Denmark, DKK, relocation ban, 2-page CV or LaTeX. Do not consider missing documents as failing recruitment conditions. Do not attach psychological tests or self-publish personal project data.
 
-Ba helper posting_guard.py, page_decode.py và job_key.py được sao chép nguyên
-byte từ tools/ ở commit trên, dùng thư viện chuẩn Python. Các test upstream
-tương ứng được giữ; chỉ đổi đường dẫn tools thành scripts trong test để chạy
-trên bản cài. Không đóng gói scraper theo thị trường hoặc tự cài Bun/TeX.
+The three helpers posting_guard.py, page_decode.py and job_key.py were copied in whole bytes from tools/ in the above commit, using the Python standard library. The corresponding upstream tests are kept; Just change the tools path to scripts in the test to run on the installation. Do not package a commercial scraper or install Bun/TeX yourself.
 
-Bản gốc và manifest checksum được lưu trong gói bàn giao của lần cài.
-Bản cài là bản cá nhân hóa riêng: cập nhật upstream cần đối chiếu diff, giữ
-bản sao và chạy lại kiểm tra; không git pull đè nội dung đã sửa, không thêm
-auto-update, lịch chạy hoặc memory từ việc cài skill này.
+The original and manifest checksum are saved in the installation delivery package. The installation is a personalized version: upstream updates need to compare diffs, keep a copy and run the test again; Do not git pull over the edited content, do not add auto-update, schedule or memory from installing this skill.
 
-[REDACTED_PRIVATE_PROFILE_HISTORY]. assets/user-context.json chỉ giữ bối cảnh tối thiểu và
-active_profile.path để skill đọc lại đúng dữ liệu người dùng đã yêu cầu lưu.
+[REDACTED_PRIVATE_PROFILE_HISTORY]. assets/user-context.json only keeps the minimal context and active_profile.path so that the skill reads back the correct user data that was requested to be saved.

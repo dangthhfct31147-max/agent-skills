@@ -1,37 +1,37 @@
-# Bản đồ nguồn an toàn theo ngành
+# Safety source map by industry
 
-Tra cứu ban đầu ngày 08/11/2026. Danh mục phục vụ định tuyến, không chứa ngưỡng kỹ thuật mặc định. Với yêu cầu thực tế, kiểm hiệu lực, phạm vi cơ sở, văn bản sửa đổi, quy định địa phương và quy trình được phê duyệt tại thời điểm dùng.
+Original lookup on November 8, 2026. Directory for routing, does not contain default technical thresholds. With actual requirements, validity checks, facility scope, amendment documents, local regulations and approved procedures at the time of use.
 
-## Nền tảng và địa bàn
+## Platform and location
 
-- ILO mô tả quản lý ATVSLĐ có sự tham gia của người lao động và cải tiến liên tục. NIOSH xếp ưu tiên loại bỏ, thay thế, kỹ thuật, hành chính, rồi PPE. Dùng làm khung chọn biện pháp và chủ sở hữu. [ILO-OSH](https://www.ilo.org/topics-and-sectors/safety-and-health-work/occupational-safety-and-health-management-systems) · [NIOSH Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/)
-- Tại Việt Nam, bắt đầu kiểm từ Luật ATVSLĐ và văn bản hướng dẫn, sửa đổi hoặc thay thế liên quan. Tra QCVN/văn bản chuyên ngành, thiết bị và địa bàn cụ thể. Phân biệt yêu cầu pháp lý với hợp đồng và quy trình cơ sở. [Cổng văn bản Chính phủ — 84/2015/QH13](https://vanban.chinhphu.vn/?classid=1&docid=180606&pageid=27160&typegroupid=3)
-- Nguồn OSHA/FAA/FDA bên dưới có phạm vi Hoa Kỳ hoặc là tài liệu hướng dẫn Hoa Kỳ. Kiểm thẩm quyền và điều khoản áp dụng trước khi dùng tại nơi khác. Với tài liệu doanh nghiệp, ghi rõ tài liệu công khai nói gì và còn thiếu bằng chứng gì tại cơ sở đang xét.
+- ILO describes OSH management as involving worker participation and continuous improvement. NIOSH prioritizes removal, replacement, technical, administrative, then PPE. Used as a framework for choosing measures and owners. [ILO-OSH](https://www.ilo.org/topics-and-sectors/safety-and-health-work/occupational-safety-and-health-management-systems) · [NIOSH Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/)
+- In Vietnam, start checking from the OSH Law and related guiding documents, amendments or replacements. Look up QCVN/specialized documents, equipment and specific areas. Distinguish legal requirements from underlying contracts and processes. [Government Document Portal — 84/2015/QH13](https://vanban.chinhphu.vn/?classid=1&docid=180606&pageid=27160&typegroupid=3)
+- The OSHA/FAA/FDA source below is for the United States or is a US guidance document. Check applicable jurisdiction and terms before using elsewhere. With business documents, clearly state what the public documents say and what evidence is lacking at the facility under consideration.
 
-## Sản xuất và bảo trì máy
+## Machine production and maintenance
 
-- Rà nguồn năng lượng điện, khí, thủy lực, cơ và năng lượng lưu trữ theo thiết bị, điểm giao ca và nhà thầu. Yêu cầu hồ sơ cô lập, kiểm xác minh và thẩm quyền của người phụ trách theo quy trình thiết bị. OSHA 1910.147 là điểm tra cho phạm vi general industry của Hoa Kỳ. Toyota mô tả dừng dây chuyền khi có bất thường trong Jidoka, hữu ích để thiết kế tín hiệu lỗi chất lượng và quyền dừng. Kiểm riêng biện pháp cô lập năng lượng khi bảo trì. [OSHA Control of Hazardous Energy](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) · [Toyota Production System](https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html)
+- Review electrical, gas, hydraulic, mechanical and stored energy sources by equipment, shift points and contractors. Request isolation records, verification and authority of person in charge according to equipment procedures. OSHA 1910.147 is the reference point for the general industry of the United States. Toyota describes stopping the line when there is an abnormality in Jidoka, which is useful for designing quality error signals and stopping permissions. Separately check energy isolation measures during maintenance. [OSHA Control of Hazardous Energy](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) · [Toyota Production System](https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html)
 
-## Xây dựng và làm việc trên cao
+## Construction and working at height
 
-- Xác định hoạt động, bề mặt, cạnh mở, thay đổi giai đoạn và người nằm dưới vùng làm việc. Kiểm bằng chứng về phương án tránh làm trên cao, bảo vệ tập thể, thiết kế neo, kiểm thiết bị, điều kiện thời tiết, giám sát và phương án cứu hộ phù hợp công việc. Tra đúng điều khoản/phân loại hoạt động thay vì sao một độ cao cho mọi việc. [OSHA Construction Safety Program](https://www.osha.gov/etools/construction/safety-health-program) · [OSHA 1926.501](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501)
+- Identify activities, surfaces, open edges, phase changes, and people under the work area. Check evidence of plans to avoid working at height, collective protection, anchor design, equipment checks, weather conditions, supervision and rescue plans suitable for the job. Look up the correct terms/categories of activities instead of copying one height for everything. [OSHA Construction Safety Program](https://www.osha.gov/etools/construction/safety-health-program) · [OSHA 1926.501](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501)
 
-## Thực phẩm và đồ uống
+## Food and beverages
 
-- Vẽ dòng sản phẩm và phân tích mối nguy sinh học, hóa học, vật lý và dị ứng theo sản phẩm. Kiểm điều kiện tiên quyết, điểm kiểm soát tới hạn, căn cứ thẩm định giới hạn, cách theo dõi, xử lý lô khi lệch, xác minh và hồ sơ. Phân biệt thẩm định kiểm soát có hiệu quả với xác minh đang thực hiện đúng. Kiểm quy định áp dụng cho cơ sở và thị trường trước khi chọn giới hạn. Nestlé công bố cách quản lý an toàn và chất lượng sản phẩm như một ví dụ doanh nghiệp. [FDA HACCP Principles](https://www.fda.gov/food/hazard-analysis-critical-control-point-haccp/haccp-principles-application-guidelines) · [Nestlé về chất lượng và an toàn](https://www.nestle.com/about/quality-safety)
+- Draw the product flow and analyze biological, chemical, physical and allergenic hazards by product. Check prerequisites, critical control points, basis for limit appraisal, how to monitor, handle batch deviations, verification and records. Distinguish effective control verification from verification of correct implementation. Check the regulations that apply to your facility and market before choosing a limit. Nestlé publishes product safety and quality management as a corporate example. [FDA HACCP Principles](https://www.fda.gov/food/hazard-analysis-critical-control-point-haccp/haccp-principles-application-guidelines) · [Nestlé about quality and safety](https://www.nestle.com/about/quality-safety)
 
-## Hóa chất và dầu khí
+## Chemical and petroleum
 
-- Kiểm phân tích mối nguy quá trình, tính toàn vẹn thiết bị, cảnh báo/liên động, quản lý thay đổi và rà soát trước khởi động khi áp dụng. Kiểm rào chắn tránh và giảm sự cố thoát chất nguy hiểm, kể cả nguyên nhân chung và tình huống bảo trì. Đọc phạm vi 1910.119 trước khi gán nghĩa vụ PSM. Chevron Richmond công bố hệ thống Operational Excellence và quyền dừng việc cho nhân viên/nhà thầu. Khi dùng ví dụ, yêu cầu bằng chứng cách cơ sở nhận báo cáo, cô lập và quyết định mở lại. [OSHA 1910.119](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119) · [Chevron Richmond Health and Safety](https://richmond.chevron.com/environment/health-and-safety)
+- Check process hazard analysis, equipment integrity, alarms/interactions, change management and pre-startup review where applicable. Check barriers to avoid and reduce hazardous substance releases, including general causes and maintenance situations. Read range 1910.119 before assigning PSM obligations. Chevron Richmond announces Operational Excellence system and stop work rights for employees/contractors. When using examples, request evidence of how the facility received the report, isolated, and decided to reopen. [OSHA 1910.119](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119) · [Chevron Richmond Health and Safety](https://richmond.chevron.com/environment/health-and-safety)
 
-## Hàng không
+## Aviation
 
-- Rà Safety Management System theo chính sách, quản lý rủi ro, đảm bảo an toàn và thúc đẩy an toàn. Kiểm hazard log, báo cáo bất thường, hồ sơ thay đổi, xác nhận hành động khắc phục và thẩm quyền phê duyệt trong phạm vi tổ chức. Boeing công bố SMS và kênh Speak Up trong báo cáo của công ty. Kiểm riêng nguồn của cơ quan quản lý và bằng chứng thực hiện nếu cần đánh giá cơ sở/sản phẩm. [FAA SMS Components](https://www.faa.gov/about/initiatives/sms/explained/components) · [Boeing CASO Report](https://www.boeing.com/safety/caso-report)
+- Review the Safety Management System according to policy, manage risks, ensure safety and promote safety. Check hazard logs, anomaly reports, change records, corrective action validation and approval authority within the organization. Boeing announced SMS and Speak Up channel in company report. Separately check regulatory agency sources and evidence of implementation if facility/product assessment is required. [FAA SMS Components](https://www.faa.gov/about/initiatives/sms/explained/components) · [Boeing CASO Report](https://www.boeing.com/safety/caso-report)
 
-## Dịch vụ số và phần mềm
+## Digital services and software
 
-- Với độ tin cậy, định nghĩa chỉ số người dùng, mục tiêu SLO, cửa sổ và ngân sách lỗi. Kiểm tiêu chí tạm dừng phát hành, ngoại lệ, người phê duyệt, rollback và phục hồi. Dùng chính sách ví dụ của Google SRE để so cơ chế, rồi dùng SLO thực tế của dịch vụ. Với an ninh mạng, dùng NIST CSF 2.0 để rà quản trị, nhận diện, bảo vệ, phát hiện, ứng phó và phục hồi. Tách rủi ro xâm nhập, quyền riêng tư và mất dữ liệu khỏi phần gián đoạn được chấp nhận theo SLO. [Google SRE Example Error Budget Policy](https://sre.google/workbook/error-budget-policy/) · [NIST CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29)
+- With reliability, user metric definition, SLO target, window and error budget. Check publishing pauses, exceptions, approvers, rollback, and recovery criteria. Use the Google SRE example policy to compare the mechanism, then use the service's actual SLO. For network security, use NIST CSF 2.0 to manage, identify, protect, detect, respond and recover. Separate intrusion, privacy, and data loss risks from acceptable disruptions according to SLOs. [Google SRE Example Error Budget Policy](https://sre.google/workbook/error-budget-policy/) · [NIST CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29)
 
-## Ví dụ rà soát hồ sơ
+## Document review example
 
-Một máy có interlock nhưng hồ sơ thử chỉ xác nhận khi điện chính còn. Rào chắn còn thiếu bằng chứng ở kịch bản mất điện và cấp lại điện. Ghi thiết bị, hành vi chưa xác nhận, người có thẩm quyền, hồ sơ thử cần yêu cầu, và điều kiện giữ máy ngoài vận hành theo SOP áp dụng. Kết luận an toàn gắn với việc xác minh rào chắn cho kịch bản đó.
+A machine has interlock but test records only confirm when the main power is on. The barrier still lacks evidence in the power outage and power re-supply scenario. Record the equipment, unconfirmed behavior, authorized personnel, required test records, and conditions for keeping the external machine operating according to the applicable SOP. The safety conclusion is tied to barrier verification for that scenario.

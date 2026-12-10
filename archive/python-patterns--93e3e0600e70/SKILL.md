@@ -1,20 +1,20 @@
 ---
 name: python-patterns
-description: Viết hoặc review Python về readability, type hints, context manager, generator, exception và tổ chức module theo phiên bản cùng quy chuẩn dự án.
+description: "Write or review Python about readability, type hints, context manager, generator, exceptions and organizing modules according to version and project standards."
 license: MIT
 metadata:
   origin: ECC
 ---
 
-# Python dễ đọc và đúng ngữ cảnh
+# Python is easy to read and in context
 
-Nguồn ECC ban đầu phục vụ Claude Code và nhiều agent khác. Đọc phần liên quan trong [bản nguồn](references/upstream.md) khi cần ví dụ. Nguồn và SHA ở `origin.json`.
+The original ECC source serving Claude Code and many other agents. Read the relevant section in [source version](references/upstream.md) when an example is needed. Source and SHA in `origin.json`.
 
-1. Trước khi chạy Python hoặc cài package, dùng môi trường ảo đã cấu hình và kích hoạt trong phiên lệnh; nếu chưa có, tạo theo công cụ dự án. Dừng khi kích hoạt thất bại. Dùng interpreter trong môi trường đó, không cài package toàn cục.
-2. Kiểm `requires-python`, công cụ formatter/linter và style hiện có. Giữ mức tương thích này khi chọn cú pháp type hints hoặc API mới.
-3. Đặt tên theo nghiệp vụ; dùng type hints ở các ranh giới giúp hiểu contract. Ưu tiên context manager cho tài nguyên, generator khi cần xử lý lười, comprehension khi biểu thức còn dễ đọc.
-4. Bắt exception cụ thể và giữ nguyên nhân khi hữu ích; tránh nuốt lỗi hoặc đưa dữ liệu nhạy cảm vào thông báo/log. Chọn giữa tra cứu trực tiếp, `.get()` và try/except theo ngữ nghĩa thực tế.
-5. Dùng dataclass, protocol, decorator, concurrency hoặc `__slots__` khi chúng giải quyết nhu cầu cụ thể. Với tối ưu, đo trước/sau; xem xét tính đúng của shared state, thứ tự và giới hạn song song.
-6. Chạy kiểm tra phù hợp đã được dự án cấu hình. Danh sách Black/isort/Ruff/Pylint/mypy trong nguồn là các lựa chọn, không phải yêu cầu cài hoặc chạy đồng thời; ví dụ `pyproject.toml` cần đối chiếu phiên bản công cụ trước khi dùng.
+1. Before running Python or installing packages, use the configured virtual environment and activate it in a command session; If you don't have one, create it using the project tool. Stop when activation fails. Use the interpreter in that environment, do not install the global package.
+2. Check `requires-python`, existing formatter/linter and style tool. Keep this level of compatibility when choosing syntax type hints or new APIs.
+3. Name according to business; Use type hints at boundaries to help understand the contract. Prioritize context manager for resources, generator when lazy processing is needed, comprehension when expressions are still easy to read.
+4. Catch specific exceptions and preserve the cause when useful; Avoid swallowing errors or including sensitive data in notifications/logs. Choose between direct lookup, `.get()` and try/except according to actual semantics.
+5. Use dataclass, protocol, decorator, concurrency or `__slots__` as they address a specific need. With optimal, before/after measurement; Consider shared state correctness, ordering, and parallelism limits.
+6. Run the appropriate tests that have been configured by the project. The Black/isort/Ruff/Pylint/mypy listings in the source are options, not required to be installed or run concurrently; example `pyproject.toml` needs to compare the tool version before using.
 
-Đổi layout package hoặc style diện rộng cần nằm trong phạm vi yêu cầu; sửa phần liên quan và giữ hành vi đã chốt.
+Changing layout packages or large-scale styles needs to be within the scope of requirements; Fix the relevant part and keep the latched behavior.

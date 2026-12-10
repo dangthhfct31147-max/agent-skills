@@ -1,19 +1,19 @@
-# Phương pháp và nguồn đọc
+# Reading methods and sources
 
-Đọc chọn mục liên quan ngày 08/11/2026. Các dòng dưới là điều kiện kiểm, không phải bảo đảm thiết kế hợp lệ.
+Read the relevant section on November 8, 2026. The lines below are test conditions, not a guarantee of a valid design.
 
-| Thiết kế | Kiểm gì |
+| Design | Check what |
 | --- | --- |
-| Ngẫu nhiên (RCT/A-B) | Đơn vị ngẫu nhiên và đơn vị phân tích, dữ liệu mất, tiếp nhận sai nhóm, lan truyền, đo đồng nhất. Ưu tiên báo ITT. Nếu ngẫu nhiên theo cụm, dùng sai số phù hợp. |
-| Khác biệt trong khác biệt (DiD) | Diễn biến đối chứng hợp lý nếu không can thiệp, tránh cú sốc riêng nhóm, kiểm anticipation/thành phần mẫu. Xu hướng trước tương tự hỗ trợ chứ chưa xác lập giả định. Nếu áp dụng theo nhiều đợt, kiểm phương pháp có xử lý thời điểm và tác động không đồng nhất. |
-| Gián đoạn hồi quy (RD) | Quy tắc ngưỡng rõ, không thao túng biến chạy, bối cảnh liên tục quanh ngưỡng, kiểm độ nhạy theo bandwidth. Hiệu ứng cục bộ quanh ngưỡng. |
-| Biến công cụ (IV) | Công cụ làm đổi tiếp nhận, có cơ sở cho tính độc lập và loại trừ đường tác động trực tiếp. Diễn giải LATE cần điều kiện đơn điệu và chỉ cho nhóm tuân thủ với công cụ đó. |
-| Hồi quy/ghép hoặc so trước–sau | Nêu yếu tố gây nhiễu và độ chồng lấp. Hồi quy quan sát cần giả định nhận diện. So trước–sau đơn nhóm không tự tạo đối chứng. |
+| Random (RCT/A-B) | Random unit and analysis unit, data loss, wrong group reception, propagation, uniform measurement. Prioritize ITT reporting. If cluster random, use appropriate error. |
+| Difference in Difference (DiD) | Reasonable control behavior if no intervention, avoid group shock, check anticipation/sample composition. The previous trend is similar to support but has not established an assumption. If applied in multiple batches, check the method to handle inconsistent timing and effects. |
+| Regression Discontinuity (RD) | Clear threshold rules, no variable manipulation, constant context around threshold, sensitivity check according to bandwidth. Local effects around threshold. |
+| Tool variable (IV) | Reception modifier, with facility for independence and direct line exclusion. LATE interpretation requires monotonicity and shows the group compliance with that tool. |
+| Regression/matching or before–after comparison | State the confounding factors and overlap. Observational regression requires identification assumptions. Single-group before–after comparisons do not create self-controls. |
 
-- [Angrist và Pischke, Mastering ’Metrics — chương mẫu Randomized Trials](https://assets.press.princeton.edu/chapters/s10363.pdf). Dùng phần nhóm so sánh, sai lệch chọn mẫu và phân công để xác định kết quả đang ước lượng.
-- [Esther Duflo, Field Experiments and the Practice of Policy (2019)](https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf). Dùng phần về thử nghiệm, thiết kế chính sách và mở rộng để tách câu hỏi tác động khỏi câu hỏi triển khai.
-- [Hội đồng giải Khoa học Kinh tế 2021 — Scientific Background](https://www.nobelprize.org/uploads/2021/10/advanced-economicsciencesprize2021.pdf). Dùng phần Card, Angrist và Imbens để nối tự nhiên/thể chế tạo biến thiên với giả định nhân quả và đối tượng nhận tác động.
-- [Banerjee, Karlan và Zinman, Six Randomized Evaluations of Microcredit](https://www.povertyactionlab.org/sites/default/files/research-paper/AEJ%20Banerjee%20Intro.pdf). Dùng phần thiết kế và bối cảnh để kiểm khác biệt quần thể, can thiệp và kết quả giữa nhiều nơi.
-- [J-PAL, Adapting and Scaling Evidence-Based Programs](https://www.povertyactionlab.org/blog/10-26-20/devils-details-adapting-and-scaling-evidence-based-programs). Dùng điều kiện địa phương và khả năng thực thi để lập danh sách kiểm chứng khi áp dụng ở nơi mới.
+- [Angrist and Pischke, Mastering ’Metrics — sample chapter Randomized Trials](https://assets.press.princeton.edu/chapters/s10363.pdf). Use the comparison group section, sampling bias, and assignment to determine the outcome being estimated.
+- [Esther Duflo, Field Experiments and the Practice of Policy (2019)](https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf). Use the sections on experimentation, policy design, and scaling to separate impact questions from implementation questions.
+- [Economic Sciences Prize Council 2021 — Scientific Background](https://www.nobelprize.org/uploads/2021/10/advanced-economicsciencesprize2021.pdf). Use the Card, Angrist and Imbens sections to connect the nature/institution of variation with the causal assumption and the object receiving the impact.
+- [Banerjee, Karlan and Zinman, Six Randomized Evaluations of Microcredit](https://www.povertyactionlab.org/sites/default/files/research-paper/AEJ%20Banerjee%20Intro.pdf). Use design and context to examine differences in populations, interventions, and outcomes across settings.
+- [J-PAL, Adapting and Scaling Evidence-Based Programs](https://www.povertyactionlab.org/blog/10-26-20/devils-details-adapting-and-scaling-evidence-based-programs). Use local conditions and implementation capabilities to create a checklist for implementation in a new location.
 
-Ví dụ tự tạo. Tỷ lệ mua của nhóm thử tăng từ 10% lên 15%, nhóm so sánh từ 9% lên 13%. Phép tính DiD là 1 điểm phần trăm. Cần lý do thuyết phục về diễn biến giả định và sai số trước khi gọi 1 điểm là tác động. Nếu phải tăng ít nhất 3 điểm mới hòa vốn, so khoảng bất định với ngưỡng 3, không chỉ với số 0.
+Self-generated example. The purchase rate of the trial group increased from 10% to 15%, the comparison group from 9% to 13%. The DiD calculation is 1 percentage point. Need convincing reasons about the assumed evolution and error before calling a point an impact. If you have to gain at least 3 points to break even, compare the uncertainty to the threshold of 3, not just to zero.

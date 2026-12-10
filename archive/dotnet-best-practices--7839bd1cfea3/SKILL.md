@@ -1,18 +1,18 @@
 ---
 name: dotnet-best-practices
-description: Viết hoặc review .NET/C# về naming, async, disposal, DI, logging, cấu hình và trách nhiệm module; bám target framework và convention của solution.
+description: "Write or review .NET/C# about naming, async, disposal, DI, logging, configuration and module responsibilities; Stick to the target framework and conventions of the solution."
 license: MIT
 ---
 
-# .NET/C# theo quy chuẩn của solution
+# .NET/C# according to solution standards
 
-Chuyển từ skill của GitHub Copilot. [Bản nguồn](references/upstream.md) được giữ nguyên; `${selection}` trong nguồn tương ứng đoạn code, file hoặc diff người dùng đang yêu cầu xử lý. Nguồn và SHA ở `origin.json`.
+Transferred from GitHub Copilot skill. [Source version](references/upstream.md) is preserved; `${selection}` in the source corresponding to the code, file or diff the user is requesting processing. Source and SHA in `origin.json`.
 
-1. Đọc `AGENTS.md`, `.editorconfig`, project/solution, target framework, `LangVersion`, nullable settings, analyzer và code lân cận.
-2. Giữ namespace, naming và cách tổ chức của solution. Tách trách nhiệm khi giúp hiểu luồng; thêm interface/factory/base class khi có nhu cầu thay thế, vòng đời hoặc tái sử dụng cụ thể.
-3. Với async, kiểm I/O, cancellation, exception và UI context. Tránh blocking trên Task và dùng async theo luồng gọi. Cân nhắc `ConfigureAwait(false)` theo ngữ cảnh thư viện/UI, không áp dụng máy móc.
-4. Quản lý `IDisposable`/`IAsyncDisposable` và lifetime DI đúng chủ sở hữu; tránh service lifetime gây giữ sai state. Dùng cú pháp constructor phù hợp phiên bản và style dự án.
-5. Dùng logging, localization và cấu hình đã có; giữ thông tin lỗi hữu ích và tránh lộ dữ liệu nhạy cảm. XML docs tập trung vào public contract cần giải thích theo chính sách dự án.
-6. Chạy build, analyzer và test phù hợp của solution; kiểm runtime liên quan khi đổi hành vi, nhất là UI và tương tác native.
+1. Read `AGENTS.md`, `.editorconfig`, project/solution, target framework, `LangVersion`, nullable settings, analyzer and neighboring code.
+2. Keeps the namespace, naming and organization of the solution. Separation of responsibilities when helping to understand the flow; add interface/factory/base class when there is a specific replacement, lifecycle or reuse need.
+3. With async, check I/O, cancellation, exception and UI context. Avoid blocking on Tasks and use async according to the calling thread. Consider `ConfigureAwait(false)` in library/UI context, not mechanically applicable.
+4. Manager `IDisposable`/`IAsyncDisposable` and lifetime DI are the correct owners; Avoid service lifetime causing incorrect state retention. Use constructor syntax appropriate to your project version and style.
+5. Use existing logging, localization and configuration; Keep error information useful and avoid exposing sensitive data. XML docs focus on public contracts that need to be explained according to project policies.
+6. Run the appropriate build, analyzer and test of the solution; Check the runtime involved when changing behavior, especially UI and native interactions.
 
-Bản nguồn gắn một số lựa chọn với dự án mẫu: MSTest, Moq, FluentAssertions, Semantic Kernel, namespace mẫu, resource layout và Command Handler. Chúng không phải phụ thuộc bắt buộc và không thay framework, thư viện hoặc kiến trúc mà dự án đã chọn.
+The source attaches several options to the sample project: MSTest, Moq, FluentAssertions, Semantic Kernel, sample namespace, resource layout and Command Handler. They are not required dependencies and do not change the framework, libraries, or architecture the project has chosen.

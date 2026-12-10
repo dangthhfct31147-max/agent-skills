@@ -1,16 +1,16 @@
 ---
 name: causal-evidence-review
-description: Đọc phản biện nghiên cứu, kiểm tuyên bố nhân quả hoặc thiết kế thử nghiệm chính sách và sản phẩm có nhóm so sánh.
+description: "Critically read research, test causal claims, or design policy and product experiments with comparison groups."
 ---
 
-# Kiểm bằng chứng nhân quả
+# Testing causal evidence
 
-Viết câu hỏi bằng dân số đích, can thiệp, phương án so sánh, kết quả, kỳ và quyết định phụ thuộc. Lấy bài gốc và các mục thiết kế/kết quả liên quan. Với mỗi kết luận, ghi đúng đối tượng nghiên cứu, biến kết quả, đơn vị, ước lượng và khoảng bất định nếu nguồn báo. Ghi rõ phần đã đọc và dữ kiện chưa thấy.
+Write questions using target population, intervention, comparator, outcome, period, and dependent decision. Get the original post and related design/results items. For each conclusion, write the correct research object, outcome variable, unit, estimate, and uncertainty range if reported by the source. Clearly state the parts you have read and the information you have not seen.
 
-1. **Xác định đại lượng.** Phân biệt tác động của phân công (ITT), tác động của thực sự tham gia, và tác động cục bộ lên nhóm tuân thủ trong thiết kế biến công cụ. Không đổi mẫu số, điểm phần trăm thành phần trăm, hoặc kết quả trung gian thành kết quả cuối.
-2. **Kiểm nhóm so sánh.** Xác định vì sao nhóm sẽ có kết quả tương đương nếu không can thiệp. Kiểm cơ chế phân công, tự chọn, mất mẫu, lan truyền, đo khác nhau, chính sách xảy ra đồng thời và điều chỉnh nhiều phép thử khi quan trọng. Đọc [thiết kế và giả định](references/designs.md) cho phương pháp trong bài.
-3. **Kiểm mức ý nghĩa cho quyết định.** So cỡ tác động và khoảng bất định với hiệu quả tối thiểu đủ đổi lựa chọn. Nếu khoảng gồm cả tác động có ích lẫn vô ích, ghi kết quả chưa phân giải. Thiết kế tốt trong một bối cảnh vẫn cần kiểm khả năng áp dụng ở nơi khác.
-4. **Kiểm chuyển giao.** So cơ chế, điều kiện địa phương, quần thể, nhà triển khai, mức tham gia, chi phí và phản ứng khi nhân rộng. Dùng dữ liệu địa phương cho phần còn thiếu. Khi tác động chưa nhận diện được, dùng số mô tả, ngưỡng hoặc kịch bản có nhãn, không dùng làm hệ số dự báo đã được xác minh.
-5. **Chọn phép thử nếu bằng chứng thiếu.** Đặt đơn vị phân công, nhóm so sánh, biến chính, ngưỡng quyết định, thời gian, rủi ro lan truyền và cách ghi trước phân tích. Nếu đánh giá khả thi/sức mạnh thống kê thiếu dữ liệu, nêu thông số cần thu. Chọn cách thử phù hợp quyền tham gia, quyền riêng tư và kiểm soát an toàn.
+1. **Determine the quantity.** Distinguishing the effects of assignment (ITT), effects of actual participation, and local effects on group compliance in instrumental variable design. Do not change denominators, percentage points to percentages, or intermediate results to final results.
+2. **Comparison group test.** Determine why the group would have had equivalent results without the intervention. Check assignment, self-selection, sample loss, propagation, differential measurements, concurrency policies, and adjust multiple tests when important. Read [design and assumptions](references/designs.md) for the method in the article.
+3. **Check the significance level for the decision.** Compare the impact size and uncertainty range with the minimum effective enough to change options. If the range includes both beneficial and unfavorable effects, record the unresolved result. Good design in one context still requires testing for applicability elsewhere.
+4. **Check transfer.** Compare mechanisms, local conditions, populations, implementers, participation levels, costs and reactions to scaling up. Use local data for the missing part. When the impact is not identified, use the descriptor number, threshold, or labeled scenario, not as a verified prediction coefficient.
+5. **Select test if evidence is lacking.** Set assignment unit, comparison group, key variable, decision threshold, time, spread risk, and analysis prerecording. If the feasibility/statistical power assessment lacks data, state the parameters to be obtained. Choose the right testing method for participation, privacy, and security controls.
 
-Bàn giao kết luận theo từng tuyên bố, bằng chứng ủng hộ/phản bác, điều kiện nhận diện, giới hạn áp dụng và hành động đo tiếp. Với tìm kiếm tài liệu, truy nguồn gốc và lọc mức liên quan trước khi áp rubric phương pháp.
+Deliver conclusions according to each statement, supporting/refuting evidence, identification conditions, application limits and further actions. With literature search, traceability and relevance filtering before applying method rubric.

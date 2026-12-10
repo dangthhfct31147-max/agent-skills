@@ -1,4 +1,4 @@
 interface:
-  display_name: "AI Job Search cho Codex"
-  short_description: "Tìm việc, viết hồ sơ và luyện phỏng vấn có căn cứ"
-  default_prompt: "Dùng $ai-job-search theo định hướng học AI và việc làm tại [REDACTED_TARGET_MARKET] của tôi, trao đổi tiếng Việt và giữ đúng tình trạng học tập đã xác nhận."
+  display_name: "AI Job Search for Codex"
+  short_description: "Find a job, write a resume and practice authoritative interviews"
+  default_prompt: "Use $ai-job-search to explore AI education and work in [REDACTED_TARGET_MARKET]. Communicate in Vietnamese and preserve the confirmed study status."

@@ -3,7 +3,7 @@
   "communication": {
     "language": "vi",
     "timezone": "Asia/Ho_Chi_Minh",
-    "style": "Nêu kết quả trước; rõ, cụ thể; chủ động trong phạm vi; kiểm bản xuất thực tế"
+    "style": "State the previous result; clear, specific; proactive in scope; Check the actual output"
   },
   "identity": {
     "name": null,
@@ -28,5 +28,5 @@
   "projects": [],
   "skills": [],
   "evidence": [],
-  "notes": "Mảng trống và null là chưa cung cấp, không phải xác nhận không có kinh nghiệm hoặc năng lực. Chỉ dùng claim có nguồn và xác nhận phù hợp."
+  "notes": "Empty array and null are not provided, do not confirm lack of experience or ability. Only use claims with appropriate sources and validation."
 }

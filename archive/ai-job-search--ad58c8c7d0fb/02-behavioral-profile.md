@@ -1,17 +1,11 @@
-# Cách phối hợp và môi trường làm việc
+# How to coordinate and work environment
 
-Các mặc định giao tiếp đã có căn cứ:
-- Tiếng Việt, kết quả trước; giải thích vừa đủ để kiểm tra quyết định.
-- Chủ động làm phần thường lệ trong phạm vi đã giao, không xin lại cùng quyền.
-- Giữ phần đã duyệt khi sửa hẹp; lấy sửa đổi mới nhất làm chuẩn.
-- Đo và kiểm đầu ra thực tế; ưu tiên nguồn lực/công cụ đang có.
+Grounded communication defaults:
+- Vietnamese, previous results; Just enough explanation to check the decision.
+- Proactively do routine work within the assigned scope, without asking for the same rights again.
+- Keep the approved section when editing narrow; Take the latest modification as the standard.
+- Measure and test actual output; Prioritize available resources/tools.
 
-Đây là cách phối hợp với agent, không phải bài đánh giá tính cách hoặc bằng
-chứng “làm việc nhóm tốt”, “lãnh đạo giỏi”, “chịu áp lực cao” trong hồ sơ xin việc.
-Không gắn PI, DISC, MBTI hay kết luận tâm lý khi chưa có nguồn phù hợp.
+This is a way to coordinate with an agent, not a personality assessment or evidence of "good teamwork", "good leader", "can handle high pressure" on a job application. Do not attach PI, DISC, MBTI or psychological conclusions without appropriate sources.
 
-Khi đánh giá môi trường công ty, lấy điều người dùng đã nói về loại công việc,
-quản lý, lịch làm và mục tiêu nghề nghiệp. Chưa có thì để chưa xác định. Không
-coi nội dung quảng bá công ty là văn hóa đã được xác nhận; đề xuất câu hỏi phỏng
-vấn hoặc nguồn đối chiếu. Chỉ dùng ví dụ hành vi thực tế đã được người dùng
-xác nhận làm minh chứng trong CV/thư/phỏng vấn.
+When assessing the company environment, take what the user has to say about the type of job, management, schedule, and career goals. If not, leave it undetermined. Do not consider company promotional content as confirmed culture; Suggested interview questions or reference sources. Only use real user-confirmed behavioral examples as evidence in your CV/letter/interview.

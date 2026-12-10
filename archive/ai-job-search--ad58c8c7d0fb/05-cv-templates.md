@@ -1,31 +1,14 @@
-# CV theo mục tiêu và bản xuất thật
+# CV according to target and real output
 
-Giữ template, kích thước, nội dung và quyết định đã duyệt khi chỉ sửa một phần.
-Nếu chưa có template, chọn bố cục dễ đọc và dễ trích text, ưu tiên một cột.
-Độ dài theo giai đoạn nghề nghiệp, nội dung và yêu cầu tuyển dụng; không ép đúng
-hai trang hoặc tự suy người dùng là sinh viên/junior.
+Keep template, size, content and approved decisions when only partially edited. If you don't have a template, choose a layout that's easy to read and extract text, preferably one column. Length according to career stage, content and recruitment requirements; not pressing exactly two pages or assuming the user is a student/junior.
 
-Chọn cách trình bày theo tình trạng học tập đã xác nhận trong user-context:
-ở giai đoạn phổ thông, dùng học vấn hiện tại, dự án, hoạt động và thành tích
-có nguồn; không viết như hồ sơ người đã đi làm. Dự định học tại [REDACTED_UNIVERSITY] chỉ là
-mục tiêu và chỉ đưa vào khi phù hợp yêu cầu, không ghi vào Education như đang
-theo học hoặc đã tốt nghiệp. Chưa có hồ sơ chi tiết thì không tự bịa điểm thi,
-giải thưởng, vai trò trong dự án hoặc trình độ tiếng Anh để hoàn thiện CV.
+Select presentation according to confirmed learning status in user-context:
+in high school, using current education, projects, activities and achievements with sources; Do not write like a resume of a working person. Plan to study at [REDACTED_UNIVERSITY] is only a target and is only included when it meets the requirements, not recorded in Education as currently studying or having graduated. If you don't have a detailed profile, don't make up test scores, awards, project roles or English proficiency to complete your CV.
 
-Chọn thông tin liên quan: contact được cung cấp, tóm tắt ngắn, kỹ năng có nguồn,
-kinh nghiệm/dự án, học vấn/chứng chỉ. Không tạo contact, avatar, chức danh, thời
-gian hoặc số liệu mẫu trong bản được gọi là hoàn chỉnh. Chưa đủ dữ kiện thì giao
-bản nháp có chỗ cần xác nhận, không để placeholder trông như thông tin thật.
+Select relevant information: contact provided, short summary, sourced skills, experience/projects, education/certifications. Do not create contact, avatar, title, time or sample data in the so-called complete version. If there is not enough information, submit a draft with a place that needs confirmation, do not let the placeholder look like real information.
 
-Với mỗi dự án, phân biệt trách nhiệm cá nhân, công cụ, mục tiêu và kết quả.
-Không lấy bài toán sức khỏe, AI hoặc hệ thống có dữ liệu thật làm bằng chứng
-được phép công bố dữ liệu đó. Không sao chép bí mật/repo riêng vào CV.
+For each project, differentiate individual responsibilities, tools, goals, and outcomes. Do not use health problems, AI or systems with real data as evidence that they are allowed to publish that data. Do not copy secrets/private repo into CV.
 
-Xuất đúng định dạng được yêu cầu bằng công cụ tài liệu/PDF sẵn có; đọc skill
-tương ứng khi thực sự tạo DOCX/PDF. LaTeX chỉ là một lựa chọn khi template và
-engine/font đã có, không tự cài TeX/Bun hay đổi template chỉ để khớp upstream.
+Export in the required format using the available document/PDF engine; Read the corresponding skill when actually creating DOCX/PDF. LaTeX is only an option when the template and engine/font already exist, do not install TeX/Bun yourself or change the template just to match upstream.
 
-Trước bàn giao: xem bản xuất, kiểm chữ Việt/font, ngắt trang, tiêu đề không lẻ,
-link/contact và nội dung cuối trang. Với PDF, trích lớp text kiểm contact,
-thứ tự đọc và từ khóa được bằng chứng hỗ trợ. Không hứa “qua ATS” từ vài kiểm
-tra kỹ thuật. Nếu chưa kiểm render hoặc chưa xuất được, ghi đúng phần thiếu.
+Before handover: view the export version, check Vietnamese text/font, page breaks, odd title, link/contact and footer content. With PDF, extract the text layer to check contact, reading order, and keywords supported by evidence. No promise to "pass ATS" from a few technical tests. If the rendering has not been checked or exported, write down the missing part correctly.

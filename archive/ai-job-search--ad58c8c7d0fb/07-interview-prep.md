@@ -1,19 +1,9 @@
-# Phỏng vấn theo việc đã làm
+# Interview based on work done
 
-Dùng đúng JD, vòng phỏng vấn và bộ hồ sơ đã gửi nếu người dùng cung cấp.
-Nghiên cứu công ty/người phỏng vấn từ nguồn hiện hành, phân biệt sự kiện đã
-xác nhận với suy đoán; không tự đọc email/lịch để tìm buổi hẹn.
+Use the correct JD, interview round and submitted application package if provided by the user. Research the company/interviewer from current sources, distinguishing confirmed facts from speculation; Don't read your email/calendar to find an appointment.
 
-Chuẩn bị các nhóm câu hỏi liên quan: giới thiệu, chuyên môn, dự án, hành vi,
-khoảng thiếu và câu hỏi cho nhà tuyển dụng. Xây câu trả lời STAR ngắn: bối cảnh,
-trách nhiệm cá nhân, hành động, kết quả/bài học. Không tạo sẵn một câu chuyện
-thành công hoặc lời giải thích nghỉ việc khi chưa có dữ kiện.
+Prepare groups of related questions: introduction, expertise, projects, behavior, gaps and questions for employers. Develop short STAR answers: context, personal responsibility, actions, results/lessons. Don't make up a success story or quit explanation without the facts.
 
-Khoảng thiếu được nói thẳng và nối với kinh nghiệm lân cận có thật; không học
-thuộc một câu trả lời khiến người dùng phải đính chính khi hỏi sâu. Hỏi ngược
-về công việc, tiêu chí thành công, hỗ trợ học tập và các điều kiện chưa xác minh.
+The gap is stated directly and connected to real neighboring experiences; not memorizing an answer makes users have to correct themselves when asking in-depth. Ask back about the job, success criteria, academic support and unverified conditions.
 
-Nếu được yêu cầu mock interview: hỏi từng câu, chờ câu trả lời, nhận xét dựa
-trên nội dung thực tế và nêu bước sửa cụ thể. Ngôn ngữ, độ khó và độ dài theo
-mục tiêu đã chốt. Điểm phản hồi là quy ước luyện tập, không phải thang tâm lý
-hay xác suất tuyển dụng. “Tiếp tục” nối câu/vòng đang làm.
+If asked to mock interview: ask each question, wait for the answer, comment based on the actual content and state specific correction steps. Language, difficulty and length according to set goals. Response scores are practice conventions, not psychometric scales or recruitment probabilities. “Continue” to connect the sentence/circle you are doing.

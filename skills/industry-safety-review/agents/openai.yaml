@@ -1,4 +1,4 @@
 interface:
-  display_name: "Rà soát an toàn vận hành"
-  short_description: "Kiểm rào chắn và điều kiện dừng theo ngành"
-  default_prompt: "Dùng $industry-safety-review để rà bằng chứng an toàn cho hoạt động này."
+  display_name: "Operational safety review"
+  short_description: "Check barriers and stopping conditions by industry"
+  default_prompt: "Use $industry-safety-review to review the safety evidence for this activity."

@@ -1,111 +1,107 @@
 # ProjectOS
 
-> Bản công khai tháng 12/2026. Nội dung trong dấu ngoặc vuông đánh dấu dữ kiện đã được che trong bản lưu này.
+> Public copy, December 2026. Bracketed placeholders mark information withheld from this snapshot.
 
-ProjectOS là không gian để người dùng và AI cùng đọc tài liệu, hướng dẫn và theo dõi các dự án cá nhân. Đây không phải hệ thống agent tự vận hành.
+ProjectOS is a workspace where the user and AI read documents, discuss decisions, and track personal projects together. ProjectOS is designed for in-session collaboration.
 
-## Bắt đầu một phiên
+## Starting a session
 
-1. AI đọc `AGENTS.md` và `PROJECT_REGISTRY.md` trước khi tư vấn.
-2. Người dùng nêu dự án hoặc vấn đề muốn trao đổi.
-3. AI đọc các tài liệu liên quan có thể truy cập, tóm tắt điều đã biết và phân biệt thông tin còn thiếu.
-4. Hai bên cùng xem xét tình trạng, lựa chọn và bước tiếp theo nếu cần.
-5. Khi người dùng yêu cầu ghi nhận, AI cập nhật hồ sơ hiện có và nêu rõ nội dung đã thay đổi.
+1. The AI reads `AGENTS.md` and `PROJECT_REGISTRY.md` before giving advice.
+2. The user identifies a project or a question.
+3. The AI reads the relevant accessible material, summarises what is known, and identifies missing information.
+4. The user and AI review status, options, and the next action where applicable.
+5. When the user asks to record a decision, the AI updates the existing document and reports what changed.
 
-Không cần mở lại một dự án chỉ để xem tài liệu hoặc trao đổi về nó.
+Viewing or discussing a project leaves its status as recorded.
 
-## Các file nền tảng
+## Core files
 
-- `AGENTS.md`: quy tắc cho AI đồng hành.
-- `PROJECT_REGISTRY.md`: danh mục dự án và trạng thái được người dùng xác nhận.
+- [AGENTS.md](AGENTS.md) contains the rules for the AI collaborator.
+- [PROJECT_REGISTRY.md](PROJECT_REGISTRY.md) contains the project list and user-confirmed statuses.
 
-Chỉ tạo hồ sơ, template hoặc thư mục bổ sung khi có nhu cầu thực tế. Không dựng trước hạ tầng Cloudflare, API, multi-agent hay dashboard.
+Create additional records, templates, or directories when an actual need arises. Start without prebuilding Cloudflare infrastructure, APIs, multi-agent systems, or dashboards.
 
-## Quy trình vòng đời dự án
+## Project lifecycle workflows
 
-Các bước dưới đây được thực hiện cùng người dùng trong phiên làm việc. Đọc và phân tích trong phạm vi yêu cầu không cần hỏi lại; chỉ hỏi khi thiếu thông tin ảnh hưởng đến quyết định hoặc cần quyền truy cập mới. Cập nhật hồ sơ khi được yêu cầu hoặc đã được cho phép trong nhiệm vụ hiện tại. Các quyết định bắt đầu, tiếp tục, tạm dừng và kết thúc dự án vẫn do người dùng xác nhận.
+Work through these steps with the user during a session. Read and analyse within a clear request's scope. Ask a question only when missing information affects a decision or when new access is required. Update existing records with authorisation. The user confirms decisions to start, resume, pause, or close a project.
 
-### 1. Truy tìm dự án bị quên hoặc nằm rải rác
+### 1. Discover misplaced or forgotten projects
 
-**Khi dùng:** người dùng muốn kiểm kê, tìm lại dự án hoặc làm rõ tài liệu chưa thuộc hồ sơ nào.
+1. Define the task's boundaries. Agree on folders, workspaces, previously supplied links, and accessible conversation history.
+2. Verify available tools and actual access. Record which sources you could read, which you could not, and the search limits. Ask for missing access or paths after checking what is available.
+3. Search by names, aliases, products, competitions, participants, dates, and cross-references. Open relevant material and examine its context before drawing conclusions.
+4. List candidates with a working name, evidence, possible objective, aliases, relationship to known projects, and open questions. A single idea, reference, or copy does not establish a separate project.
+5. Compare candidates with the registry. Require evidence before merging different names or separating material that may belong to one project.
+6. Ask the user to confirm which candidates are projects, their names, and their statuses. Register or update confirmed projects when authorised. Keep unconfirmed candidates separate.
 
-1. Đọc registry và danh mục nguồn đã biết. Xác định phạm vi được phép tìm: workspace, thư mục người dùng chỉ định, Drive, repository, ghi chú hoặc lịch sử trao đổi có thể truy cập. Không mặc định được quét toàn bộ máy hoặc tài khoản.
-2. Kiểm tra công cụ và quyền truy cập thực tế. Ghi nguồn đọc được, nguồn không truy cập được và giới hạn tìm kiếm; chỉ hỏi thêm đường dẫn hoặc quyền còn thiếu sau khi đã kiểm tra nguồn hiện có.
-3. Tìm theo tên, tên cũ, cách viết khác, sản phẩm, cuộc thi, thành viên, mốc thời gian và liên kết chéo. Mở tài liệu phù hợp để kiểm tra ngữ cảnh, không kết luận chỉ từ tên thư mục.
-4. Lập danh sách ứng viên: tên tạm, dấu vết nguồn, mục tiêu có thể có, tên khác, liên hệ với dự án đã biết và câu hỏi chưa rõ. Một ý tưởng, tài liệu tham khảo hoặc bản sao chưa đủ chứng minh có một dự án riêng.
-5. Đối chiếu ứng viên với registry. Không tự gộp các dự án có tên giống nhau hoặc tách những tên khác nhau thành nhiều dự án; trình bày bằng chứng khi chưa chắc.
-6. Cùng người dùng xác nhận ứng viên nào là dự án, tên sử dụng và trạng thái. Sau đó mới đăng ký hoặc cập nhật mục hiện có khi được phép. Ứng viên chưa xác nhận phải được tách rõ khỏi danh mục dự án đã xác nhận.
+**Minimum output.** Scope, sources and main queries, candidates with evidence, possible duplicates, gaps, and decisions for the user to confirm. Qualify coverage by the sources actually checked. Apply the current baseline PAUSED status to newly identified current projects until the user confirms otherwise. Treat historical status as unknown where evidence is missing.
 
-**Kết quả tối thiểu:** phạm vi đã tìm, nguồn và truy vấn chính, ứng viên kèm bằng chứng, khả năng trùng lặp, phần chưa tìm được và quyết định cần người dùng xác nhận. Không tuyên bố tìm hết dự án khi còn nguồn chưa kiểm tra. Với dự án hiện tại mới tìm thấy, giữ xác nhận chung PAUSED nếu người dùng chưa xác nhận thay đổi; không suy diễn trạng thái lịch sử của dự án chỉ từ tài liệu cũ.
+### 2. Start a new project or resume an existing one
 
-### 2. Bắt đầu dự án mới hoặc tiếp tục dự án cũ
+**When to use this workflow.** The user wants to prepare for or actually start or resume work. Reading a record, researching, or discussing alone leaves the existing status in place.
 
-**Khi dùng:** người dùng muốn chuẩn bị hoặc thực sự bắt đầu/tiếp tục một dự án. Việc đọc hồ sơ, nghiên cứu hay trao đổi đơn thuần không kích hoạt quy trình chuyển trạng thái.
+1. Check whether the project already exists. For an existing project, read the latest stopping point, decisions, and documents before proposing a restart.
+2. Establish the problem, objective, deliverable, exclusions, and verifiable completion criteria.
+3. Check which documents and outputs are still useful. Distinguish evidence, ideas, assumptions, and outdated information.
+4. Identify the owner, resources, time, budget, dependencies, and material risks. Record deadlines from a source or from the user's decision. Leave unknown deadlines open.
+5. Propose the smallest suitable plan, including the nearest milestone and one next action with an expected output, an owner, and a duration estimate if there is evidence for it.
+6. Ask the user to confirm PLANNING or ACTIVE. If two projects are already ACTIVE, flag the conflict and let the user decide how to proceed.
+7. When authorised, update the existing entry with the decision, source, next action, and history. Create a separate record only when useful.
 
-1. Kiểm tra dự án đã tồn tại chưa; với dự án cũ, đọc điểm dừng, quyết định và tài liệu gần nhất trước khi đề xuất làm lại.
-2. Chốt vấn đề cần giải quyết, mục tiêu, sản phẩm đầu ra, phạm vi ngoài dự án và tiêu chí hoàn thành có thể kiểm tra.
-3. Kiểm tra tài liệu và kết quả còn dùng được. Tách bằng chứng thực tế khỏi ý tưởng, giả định và thông tin lỗi thời.
-4. Làm rõ người phụ trách, nguồn lực, thời gian, ngân sách, phụ thuộc và rủi ro quan trọng. Deadline chỉ ghi khi có nguồn hoặc do người dùng chốt; không biết thì ghi chưa xác định.
-5. Đề xuất kế hoạch nhỏ nhất phù hợp: cột mốc gần nhất và một next action có hành động, đầu ra mong đợi, người thực hiện và thời lượng ước tính nếu có cơ sở. Không ép ước lượng không có căn cứ.
-6. Cùng người dùng xác nhận bắt đầu ở PLANNING hay ACTIVE. Nếu đã có hai dự án ACTIVE, nêu xung đột và để người dùng quyết định; không tự hạ trạng thái dự án khác.
-7. Khi được phép ghi nhận, cập nhật mục dự án hiện có với quyết định, nguồn, next action và lịch sử thay đổi. Chỉ tạo hồ sơ riêng khi có đủ nhu cầu, tránh sao chép trạng thái sang nhiều nơi.
+**Conditions to proceed.** The objective and completion criteria are clear, important blockers have been identified, and the user has confirmed the status. An ACTIVE project needs a concrete next action. Where a condition is missing, identify what needs clarification and retain the current status.
 
-**Điều kiện chuyển bước:** mục tiêu và tiêu chí hoàn thành đủ rõ, trở ngại quan trọng được nêu, người dùng xác nhận trạng thái; ACTIVE phải có next action cụ thể. Nếu chưa đủ, trình bày phần cần làm rõ và giữ trạng thái hiện tại.
+### 3. Maintain and review a project during a session
 
-### 3. Duy trì và review trong phiên
+**When to use this workflow.** The user asks to check progress or work on a project. Review ACTIVE projects around the next action, MAINTENANCE projects around the agreed maintenance need, and PAUSED projects when the user requests a review.
 
-**Khi dùng:** người dùng yêu cầu kiểm tra tiến độ hoặc cùng làm việc với dự án. ACTIVE được review theo bước tiếp theo; MAINTENANCE được review theo nhu cầu duy trì đã thỏa thuận. PAUSED chỉ được review khi người dùng muốn.
+1. Read the status, plan, next action, and last meaningful update.
+2. Compare plans with new evidence. Record completed, ongoing, unstarted, and unverified work. Editing the record itself does not establish product progress.
+3. Check sourced deadlines, risks, dependencies, stale information, and unresolved feedback. If an ACTIVE project has a reliable date and has had no meaningful update for at least seven days, flag it for an in-session review. If the date is missing, record the evidence gap. This seven-day check applies to ACTIVE projects.
+4. For a confirmed deadline, identify the relevant preparation windows of 30, 14, 7, 3, or 1 day and propose the necessary checks. If a deadline has passed, focus on the remaining useful work.
+5. After a milestone or competition round, summarise sourced results and feedback and propose the next objective. Status and awards require evidence and confirmation.
+6. Adjust the plan with the user and agree on the next action for ACTIVE projects. If priorities or blockers change, present BLOCKED, MAINTENANCE, PAUSED, or closure for the user's decision.
+7. When authorised, update the current record and history with the date, evidence, changes, decisions, and next action. Distinguish proposals from implemented changes.
 
-1. Đọc trạng thái, kế hoạch, next action và lần cập nhật có ý nghĩa gần nhất.
-2. So sánh kế hoạch với bằng chứng mới: việc hoàn thành, đang làm, chưa làm và phần chưa xác minh. Việc AI sửa hồ sơ không tự được tính là tiến triển sản phẩm.
-3. Kiểm tra deadline có nguồn, rủi ro, phụ thuộc, tài liệu lỗi thời và phản hồi chưa xử lý. Với ACTIVE không có cập nhật có ý nghĩa từ 7 ngày trở lên, nêu dấu hiệu cần kiểm tra trong phiên; không kết luận thất bại. Thiếu mốc thời gian thì ghi không đủ dữ liệu. Không áp dụng quy tắc này cho PAUSED.
-4. Nếu có deadline đã xác nhận, xác định mốc chuẩn bị 30/14/7/3/1 ngày phù hợp tại thời điểm review và đề xuất checklist cần thiết. Nếu đã bỏ lỡ mốc, tập trung phần còn hữu ích; không tạo hàng loạt nhắc bù hoặc thông báo nền.
-5. Sau cột mốc hoặc vòng thi, tổng hợp kết quả và feedback có nguồn, rồi đề xuất mục tiêu giai đoạn tiếp theo. Không tự tạo thành tích, deadline hoặc tự chuyển dự án sang ACTIVE.
-6. Cùng người dùng điều chỉnh kế hoạch và chốt next action cho ACTIVE. Nếu có trở ngại hoặc thay đổi ưu tiên, đề xuất BLOCKED, MAINTENANCE, PAUSED hoặc kết thúc để người dùng quyết định.
-7. Khi được phép, cập nhật hồ sơ hiện hành và lịch sử: ngày, bằng chứng, thay đổi, quyết định và bước tiếp theo. Tách đề xuất khỏi việc đã thực hiện.
+**Minimum output.** Evidence-based status, changes from the last review, uncertainties, risks requiring a decision, and the next action or the confirmation still needed. Weekly reviews happen in a session when requested.
 
-**Kết quả tối thiểu:** trạng thái theo bằng chứng, thay đổi so với lần trước, điểm chưa rõ, rủi ro cần quyết định và bước tiếp theo đã chốt hoặc đang chờ xác nhận. Review tuần là hoạt động có thể yêu cầu trong phiên, chưa có lịch chạy tự động.
+### 4. Pause a project and preserve its stopping point
 
-### 4. Tạm dừng và khôi phục
+**When to use this workflow.** The user wants to pause or return to a project. Silence alone does not establish PAUSED status.
 
-**Khi dùng:** người dùng muốn tạm dừng hoặc quay lại dự án. Một dự án im lặng lâu ngày không tự động được coi là PAUSED.
+1. Once the user confirms a pause, record the stopping point, including evidenced work, unfinished items, important material or outputs, the last decision, and remaining blockers. The reason for pausing is optional.
+2. Record a pause end date or whether it is indefinite. Record any restart conditions the user provides.
+3. Identify known external obligations and maintenance costs for the user to decide on. Tell the user which actions are still proposed before changing a booking, service, or commitment.
+4. Preserve source material in place and record PAUSED status when authorised. A PAUSED project does not require an execution task, inactivity warning, or periodic restart reminder.
+5. When the user wants to resume, review the latest stopping point, check whether deadlines and dependencies still apply, and follow workflow 2. Reassess the old plan against current conditions.
 
-1. Khi người dùng xác nhận tạm dừng, ghi điểm dừng: phần đã làm có bằng chứng, việc dang dở, tài liệu/bản sản phẩm quan trọng, quyết định gần nhất và trở ngại còn lại. Lý do là tùy chọn, không ép cung cấp.
-2. Ghi thời hạn tạm dừng hoặc vô thời hạn theo xác nhận; không tự đặt ngày trở lại. Điều kiện tiếp tục có thể để chưa xác định.
-3. Nêu các nghĩa vụ bên ngoài hoặc chi phí duy trì đã biết để người dùng quyết định xử lý. Ghi rõ việc nào chỉ được đề xuất; không tự hủy lịch, dịch vụ hay cam kết.
-4. Giữ tài liệu tại chỗ và chuyển trạng thái sang PAUSED theo quyết định của người dùng khi được phép cập nhật. Không tạo next action thực thi bắt buộc, cảnh báo đình trệ hoặc nhắc quay lại định kỳ.
-5. Khi người dùng muốn tiếp tục, đọc điểm dừng, kiểm tra tài liệu/deadline/phụ thuộc còn hiệu lực, sau đó thực hiện quy trình 2. Không tự khôi phục kế hoạch cũ như thể mọi điều kiện vẫn giữ nguyên.
-
-**Kết quả tối thiểu:** điểm dừng có thể đọc lại, tài liệu then chốt, vấn đề còn mở, điều kiện/ngày tiếp tục đã biết hoặc chưa xác định, và trạng thái do người dùng xác nhận. Thiếu thông tin thì ghi thiếu, không bịa để điền đủ checklist.
+**Minimum output.** A readable stopping point, open issues, links to key material, pause duration or an indefinite marker, and any known restart conditions. Mark missing fields as unknown.
 
 [REDACTED_PROJECT_STATUS]
 
-### 5. Kết thúc và lưu bài học
+### 5. Close a project and capture lessons
 
-**Khi dùng:** người dùng muốn đánh giá hoàn thành hoặc quyết định dừng hẳn dự án.
+**When to use this workflow.** The user wants an assessment of completion or decides to stop permanently.
 
-1. Đọc mục tiêu, tiêu chí hoàn thành và bằng chứng sản phẩm/kết quả. Nếu tiêu chí chưa từng được xác định, nêu rõ và cùng người dùng chốt cách đánh giá; không viết lại mục tiêu để hợp thức hóa kết quả.
-2. Phân biệt COMPLETED (hoàn thành mục tiêu được xác nhận), CANCELLED (người dùng quyết định dừng hẳn dù mục tiêu chưa hoàn thành) và PAUSED (còn để ngỏ khả năng tiếp tục). Không suy diễn kết thúc từ thời gian không hoạt động.
-3. Liệt kê đầu ra cuối cùng, nguồn xác minh và giới hạn; ghi nhận hạng mục chưa hoàn thành, trách nhiệm bàn giao, nghĩa vụ hoặc nhu cầu duy trì còn tồn tại. Cùng người dùng quyết định cách xử lý, không tự coi chúng đã xong.
-4. Tổng hợp bài học theo các mục: bối cảnh, điều hiệu quả, điều chưa hiệu quả, nguyên nhân có bằng chứng hoặc giả thuyết, mẫu có thể tái sử dụng, khuyến nghị tương lai và nguồn. Có thể ghi trong hồ sơ hiện có, không bắt buộc tạo file mới. Không khái quát feedback hay một kết quả đơn lẻ thành quy luật chắc chắn.
-5. Cùng người dùng xác nhận quyết định đóng dự án, trạng thái và ngày kết thúc. Nếu chưa xác nhận, giữ trạng thái hiện tại và ghi kết luận là đề xuất.
-6. Khi được phép cập nhật, ghi trạng thái, lý do/kết quả, liên kết bản cuối, việc tồn đọng và lịch sử thay đổi. Lưu trữ ở đây nghĩa là bảo toàn hồ sơ và khả năng tìm lại; không mặc định di chuyển, đổi tên hoặc xóa file gốc.
-7. Khi xem lại dự án đã đóng, vẫn cho phép đọc và rút kinh nghiệm. Muốn mở lại cần người dùng xác nhận và thực hiện quy trình 2.
+1. Review the original objective, deliverable, completion criteria, and evidence. If criteria were never defined, describe the work actually done and agree on evaluation criteria before changing status.
+2. Distinguish COMPLETED when the agreed objective is met, CANCELLED when the user chooses to stop permanently before it is met, and PAUSED when resuming remains possible.
+3. List deliverables, supporting evidence, known limits, unfinished work, handoff duties, and remaining obligations. Identify which actions still require the user's decision.
+4. Summarise lessons with the context, what worked, what did not, evidence or hypotheses, a reusable practice where supported, future recommendations, and sources. Keep lessons with the existing record where practical. Qualify conclusions drawn from one result or review.
+5. Ask the user to confirm the closure decision and date. Until then, record it as proposed and keep the current status.
+6. When authorised, update the status, outcome or reason, link to the final artefact, open items, and history. Keep original documents in place for later reference.
+7. Revisit closed projects to read material or learn from outcomes. Reopening requires user confirmation and workflow 2.
 
-**Kết quả tối thiểu:** quyết định kết thúc có xác nhận, kết quả kèm bằng chứng, liên kết đầu ra cuối hoặc ghi rõ chưa có, việc tồn đọng và cách xử lý đã biết, bài học có thể tìm lại. Chưa rõ trách nhiệm còn lại thì nêu rõ giới hạn, không tuyên bố đã đóng mọi nghĩa vụ.
+**Minimum output.** The confirmed closure decision, evidenced results, final links or known gaps, open duties, and lessons that can be found again. List any obligations whose responsible party remains unclear.
 
-## Mốc trạng thái ban đầu
+## Initial status baseline
 
 [REDACTED_PRIVATE_REGISTRY_BASELINE]
 
-## Tài liệu và quyền truy cập
+## Documents and access
 
-Định hướng lưu trữ: Google Drive giữ tài liệu gốc; GitHub có thể quản lý cấu hình, template và code. Chưa có tích hợp hoặc đồng bộ nào được thiết lập trong workspace này.
+The planned storage arrangement uses Google Drive for original documents and allows GitHub for configuration, templates, and code. This workspace currently relies on in-session access to records and documents.
 
-AI chỉ đọc được các tài liệu thực sự có quyền và công cụ truy cập trong phiên. Nếu không truy cập được một nguồn, AI phải nói rõ, không giả vờ đã đọc hoặc đã đồng bộ.
+The AI can read only material available through the tools and permissions in the current session. State which sources could not be accessed and preserve original files in place unless the user authorises changes.
 
-Không tự di chuyển, đổi tên, xóa hay ghi đè tài liệu gốc.
+## Tracking limits
 
-## Giới hạn theo dõi
-
-AI hỗ trợ kiểm tra và nhắc việc trong phiên làm việc khi đọc hồ sơ và được yêu cầu. Không có tiến trình theo dõi nền, lịch chạy hay thông báo tự động. Những khả năng đó chỉ được bổ sung nếu người dùng yêu cầu sau này.
+ProjectOS supports checking progress and discussing reminders in a session. Background tracking, scheduled runs, and automated notifications may be added if requested.

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Kiểm bằng chứng nhân quả"
-  short_description: "Phản biện nghiên cứu và thiết kế phép thử"
-  default_prompt: "Dùng $causal-evidence-review để kiểm kết luận nhân quả của nghiên cứu này."
+  display_name: "Testing causal evidence"
+  short_description: "Review research and test design"
+  default_prompt: "Use $causal-evidence-review to assess this study's causal conclusion."

@@ -1,33 +1,15 @@
-# Form, tracker và kết quả
+# Form, tracker and results
 
-## Form ứng tuyển
+## Application form
 
-Tách câu trả lời nháp với thao tác gửi. Dùng contact và thông tin xác nhận,
-kiểm giới hạn ký tự, trường bắt buộc và định dạng; không điền bừa để qua validation.
-Các câu về quốc tịch, work authorization, bảo trợ, lương, lịch bắt đầu hoặc
-cam kết pháp lý cần dữ kiện thật. Không tích điều khoản/chấp thuận hoặc submit
-khi tác vụ chỉ yêu cầu chuẩn bị câu trả lời.
+Separate draft reply from send action. Use contact and validation information, check character limits, required fields and formatting; Do not fill in haphazardly to pass validation. Questions about nationality, work authorization, sponsorship, salary, start date or legal commitment require facts. Do not check terms/consent or submit when the task only requires preparing an answer.
 
-## Lưu trạng thái
+## Save status
 
-Nếu người dùng cần theo dõi, dùng `.job-search/tracker.json` trong workspace
-đã chọn, thêm vào ignore trước khi lưu trong Git repo. Lưu URL chuẩn và
-requisition ID làm định danh khi có; helper job_key chỉ hỗ trợ tên, không bảo
-đảm hai requisition cùng công ty/chức danh là một tin. Kiểm tên đường dẫn nằm
-trong workspace, không dùng nguyên tên công ty/JD làm lệnh hoặc đường dẫn.
+If user needs tracking, use `.job-search/tracker.json` in the selected workspace, add ignore before saving in Git repo. Save canonical URL and requisition ID as identifier when available; helper job_key only supports names, does not guarantee that two requisitions with the same company/title are the same message. Check that the path name is in the workspace, do not use the entire company/JD name as a command or path.
 
-Mỗi bản ghi giữ: id, company, role, source_url, requisition_id, status,
-updated_at, evidence, artifact_paths và notes. Trạng thái: discovered,
-shortlisted, drafted, applied, interviewing, offered, rejected, withdrawn,
-accepted. Dùng null cho trường chưa biết; ngày theo giờ Việt Nam và có timezone.
-Chỉ chuyển applied khi có bằng chứng đã gửi/nộp; accepted là quyết định người
-dùng, không suy từ email offer. Cập nhật cùng ID, giữ lịch sử và bản đã gửi,
-không ghi đè hồ sơ mới lên hồ sơ từng nộp.
+Each record holds: id, company, role, source_url, requisition_id, status, updated_at, evidence, artifact_paths and notes. Status: discovered, shortlisted, drafted, applied, interviewed, offered, rejected, withdrawn, accepted. Use null for unknown fields; date according to Vietnam time and has a timezone. Only apply when there is proof of submission/submission; Accepted is a user decision, not an inference from the email offer. Update with ID, keep history and submitted versions, do not overwrite new documents on previously submitted documents.
 
-## Follow-up và connector
+## Follow-up and connector
 
-Soạn follow-up từ sự kiện đã biết và nội dung từng gửi, giữ ngắn và đúng kênh.
-Không mặc định gửi, thêm reminder hoặc automation. Nếu được giao đọc Gmail,
-Calendar hay đồng bộ Notion, khám phá connector đang có và xử lý đúng phạm vi;
-nêu nguồn email/sự kiện cho cập nhật, không đoán từ tiêu đề. Không đồng bộ CV,
-contact/lương hoặc tracker ra ngoài chỉ vì đã kết nối dịch vụ.
+Prepare follow-ups from known events and previously sent content, keeping it short and on the right channel. Do not send by default, add reminders or automation. If assigned to read Gmail, Calendar or sync Notion, discover the existing connector and handle the correct scope; State the email/event source for the update, don't guess from the title. Do not sync CV, contact/salary or tracker outside just because the service is connected.

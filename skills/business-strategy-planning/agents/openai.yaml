@@ -1,4 +1,4 @@
 interface:
-  display_name: "Lập chiến lược kinh doanh"
-  short_description: "Chọn khách hàng, kiểm lãi góp và nhịp đầu tư"
-  default_prompt: "Dùng $business-strategy-planning để so các hướng mở rộng."
+  display_name: "Create a business strategy"
+  short_description: "Select customer, check interest and investment rhythm"
+  default_prompt: "Use $business-strategy-planning to compare options for expansion."

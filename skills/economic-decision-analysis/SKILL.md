@@ -1,18 +1,18 @@
 ---
 name: economic-decision-analysis
-description: Phân tích lựa chọn kinh tế, chính sách công hoặc thiết kế thị trường qua phương án mốc, động cơ, chi phí cơ hội, phúc lợi và phân bổ.
+description: "Analyze economic, public policy, or market design options by comparing a baseline, incentives, opportunity costs, welfare, and distributional effects."
 ---
 
-# Phân tích quyết định kinh tế
+# Economic decision analysis
 
-Xác định người ra quyết định, quyền hạn, mục tiêu, kỳ phân tích, nguồn lực khan hiếm và điều kiện bắt buộc. Chọn phương án mốc khả thi, gồm cả trì hoãn nếu có lý. So ít nhất một phương án thực tế khác trên cùng phạm vi, kỳ và đơn vị.
+Identify decision makers, authorities, goals, analysis periods, scarce resources, and required conditions. Choose a feasible milestone, including a delay if reasonable. Compare at least one other realistic alternative on the same scope, period and unit.
 
-- **Giải cơ chế.** Ai biết gì, ai có quyền chọn, ai chịu chi phí và phản ứng nào có thể đổi kết quả? Nêu chuỗi từ can thiệp đến hành vi rồi đến chỉ số. Với thay đổi giá hoặc chính sách, xét lượng cung/cầu, phản ứng bên kia thị trường và khác biệt ngắn/dài hạn khi chúng ảnh hưởng kết luận.
-- **Tính ở phần thay đổi.** Tính chi phí và lợi ích tăng thêm so với mốc. So lợi ích với chi phí của đơn vị tăng thêm nếu phải chọn quy mô. Chi phí cơ hội là giá trị của lựa chọn khả thi tốt nhất bị bỏ qua. Tách dòng tiền mỗi bên, chuyển giao và chi phí tài nguyên thật. Tính riêng chi phí hành chính, méo mó hoặc ngoại tác khi có căn cứ và tránh tính trùng.
-- **Kiểm khả thi rồi mới xếp hạng.** Tách ràng buộc có thể loại phương án khỏi tiêu chí đánh đổi. So hiệu quả tổng thể và phân bổ theo nhóm, gồm bên thứ ba, người ở đuôi phân bố và nhóm có thể bị loại khỏi thị trường. Khi không đủ dữ liệu để định giá, dùng chỉ số vật lý hoặc mô tả cơ chế có bằng chứng.
-- **Chọn nhánh khi làm đổi quyết định.** Make-or-buy và quyền quyết định cần chi phí hợp đồng, giám sát và chuyển đổi. Tài nguyên chung cần ranh giới, người theo dõi, giải quyết tranh chấp và phối hợp nhiều cấp. Đấu giá cần luật, thông tin, giá trị chung/riêng, ngân sách còn lại và rủi ro chọn quá lạc quan khi thắng. Khi thông tin phân tán hoặc sức chú ý hạn chế, đặt quyền quyết định và ngưỡng tìm thêm dữ liệu phù hợp với nơi có tín hiệu.
-- **Kiểm một giả định có thể đảo lựa chọn.** Nếu không có xác suất đáng tin, dùng khoảng/kịch bản hoặc tính ngược ngưỡng. Đặt kiểm chứng cho cách giải thích cạnh tranh. Nếu dựa trên nghiên cứu nhân quả, chuyển câu hỏi về độ tin cậy và áp dụng sang `causal-evidence-review` khi có.
+- **Solve the mechanism.** Who knows what, who has the choice, who bears the costs, and what reactions can change the outcome? State the chain from intervention to behavior to indicator. For price or policy changes, consider supply/demand, other market reactions, and short/long-term differences as they influence the conclusion.
+- **Calculated in the change section.** Calculate additional costs and benefits compared to the benchmark. Compare the benefits with the costs of the additional unit if you have to choose scale. Opportunity cost is the value of the best available option forgone. Separate each side's cash flows, transfers, and real resource costs. Calculate administrative costs, distortions or externalities separately when justified and avoid double counting.
+- **Check feasibility then rate.** Separating constraints can exclude alternatives from trade-off criteria. Compare overall efficiency and distribution by group, including third parties, people at the tail of the distribution, and groups that may be excluded from the market. When there is insufficient data for valuation, use physical metrics or evidence-based mechanism descriptions.
+- **Choose a branch when changing a decision.** Make-or-buy and discretion require contract, monitoring and conversion costs. Common resources need boundaries, monitors, dispute resolution, and multi-level coordination. Auctions need rules, information, public/private value, remaining budget and the risk of choosing too optimistically when winning. When information is scattered or attention is limited, set your decision authority and threshold for finding more data that matches where the signal is.
+- **Check an assumption that can invert the selection.** If there is no reliable probability, use range/scenario or back-calculate the threshold. Set a test for competing explanations. If based on causal research, move on to questions of reliability and application `causal-evidence-review` where available.
 
-Trả quyết định hoặc điều kiện chưa thể chốt, bảng so mốc và phương án, bên được/mất, dữ kiện so với giả định, ngưỡng đổi lựa chọn và phép đo tiếp theo. Với chiến lược doanh nghiệp, chuyển phần thiết kế chiến lược và nhịp vốn sang `business-strategy-planning`.
+Returns decisions or conditions that cannot be finalized, benchmarks and options tables, winners/losses, facts versus assumptions, thresholds for changing options, and follow-up measurements. With corporate strategy, move on to strategic design and capital cadence `business-strategy-planning`.
 
-Xem [nguồn và nhánh phân tích](references/methods.md) khi cần chọn cơ chế hoặc truy nguồn. Với bài thi mô phỏng, dùng luật/dữ kiện trong đề cho phép tính. Dùng tài liệu ngoài để soi cơ chế hoặc kiểm giả định được phép.
+Xem [source and analysis branch](references/methods.md) when you need to select a mechanism or trace the source. For simulation tests, use the rules/data in the test for calculations. Using external documents to examine mechanisms or check assumptions is allowed.

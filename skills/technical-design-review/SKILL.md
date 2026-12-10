@@ -1,82 +1,82 @@
 ---
 name: technical-design-review
-description: Thẩm định kế hoạch kỹ thuật cho dự án mới, lựa chọn kiến trúc hoặc thay đổi nhiều hệ thống có rủi ro; kiểm phương án, số liệu và giả định trước khi code. Sửa nhỏ dùng kiểm tra gọn.
+description: "Review technical plans for new projects, architecture choices, and risky multi-system changes. Check options, figures, and assumptions before coding. Use a brief review for small changes."
 ---
 
-# Thẩm định thiết kế kỹ thuật
+# Technical design review
 
-Đưa ra phương án có thể triển khai, với bằng chứng cho những giả định làm đổi lựa chọn. Dùng cho lập kế hoạch ban đầu, đổi kiến trúc và review kế hoạch; yêu cầu chỉ lập kế hoạch giữ nguyên phạm vi đó.
+Provide a possible implementation, with evidence for the assumptions that change the choice. Used for initial planning, architectural changes and plan reviews; only planning requirements keep that scope intact.
 
-## Chọn độ sâu
+## Choose the depth of review
 
-- **Sửa nhỏ, dễ đảo ngược, thiết kế đã rõ:** kiểm yêu cầu, ranh giới bị ảnh hưởng và ca nghiệm thu; dùng quy trình sửa code hiện có. Chỉ mở nhánh dưới đây khi xuất hiện quyết định mới có ảnh hưởng đáng kể.
-- **Quyết định đáng kể:** đi qua các mục áp dụng bên dưới. Đào sâu những yếu tố có thể loại phương án hoặc đảo khuyến nghị; ghi lý do cho phần không áp dụng. Dùng tài liệu dự án đang có, chỉ tạo hồ sơ riêng khi giúp triển khai hoặc kiểm lại.
+- **Small correction, easy to reverse, clear design:** checks requirements, affected boundaries and acceptance cases; Use the existing code editing process. Only open the branch below when a decision has a significant impact.
+- **Significant Decision:** go through the applicable items below. Digging deeper into factors that can eliminate options or recommendations; Record reason for inapplicability. Use existing project documents, only create separate records when helping with implementation or review.
 
-## 1. Chốt câu hỏi và môi trường
+## 1. Define the question and environment
 
-Đọc hướng dẫn dự án, README, yêu cầu, kiến trúc và ADR liên quan. Với codebase hiện có, dùng code search/CodeGraph theo câu hỏi và kiểm ranh giới thực thi; tài liệu chưa khớp code cần được ghi rõ.
+Read the project guide, README, requirements, architecture, and related ADRs. With an existing codebase, use code search/CodeGraph according to the question and check execution boundaries; Documents that do not match the code should be clearly noted.
 
-Chốt người dùng và luồng dùng thật, kết quả quan sát được, phạm vi, ràng buộc bắt buộc và điều kiện nghiệm thu. Nêu thiết bị/client, môi trường triển khai, provider và phiên bản có ảnh hưởng. Phân biệt điều kiện bắt buộc với mục tiêu đánh đổi.
+Identify the users, real workflows, observable outcomes, scope, mandatory constraints, and acceptance criteria. Indicate the device/client, deployment environment, provider and affected version. Distinguish mandatory conditions from trade-off goals.
 
-Ghi riêng dữ kiện đã xác minh, giả định và dữ kiện còn thiếu. Dùng lại thông tin và quyền đã cấp; chỉ hỏi khi thiếu dữ kiện thật sự ảnh hưởng quyết định mà không thể kiểm từ nguồn sẵn có.
+Record verified facts, assumptions, and missing facts separately. Reuse granted information and permissions; Only ask when there is a lack of data that truly affects the decision and cannot be verified from available sources.
 
-**Đạt bước này:** mỗi yêu cầu quan trọng có môi trường và cách quan sát đạt/trượt; các ẩn số có thể đổi lựa chọn được chỉ ra.
+**Pass this step:** Each key requirement has an environment and a pass/fail observation; Identify unknowns that could change the choice.
 
-## 2. So phương án khả thi
+## 2. Compare possible options
 
-Đưa phương án giữ/tận dụng hệ thống hiện có làm mốc khi phù hợp, cùng lựa chọn thực tế khác. So trên cùng tải, dữ liệu, thời hạn và phạm vi. Nếu chỉ một phương án còn khả thi, nêu ràng buộc đã loại các lựa chọn khác.
+Include the option to keep/utilize the existing system as a benchmark when appropriate, along with other practical options. Compare the same load, data, duration and scope. If only one option remains viable, state the constraint that eliminates the other options.
 
-Với mỗi phương án còn lại, ghi ranh giới module/dữ liệu, dependencies, vận hành, chi phí thay đổi và đánh đổi ảnh hưởng quyết định. Phân biệt giải pháp đủ dùng hiện tại với đường mở rộng có điều kiện; đặt ngưỡng cần đổi phương án thay vì thiết kế trước mọi quy mô tương lai.
+For each remaining alternative, record the module/data boundaries, dependencies, operations, change costs, and trade-offs affecting the decision. Distinguish the current sufficient solution from the conditional expansion path; Set the threshold for changing plans instead of designing all future scales in advance.
 
-Tái dùng phần phân tích ranh giới/module của `improve-codebase-architecture` và `api-and-interface-design` khi đổi contract. Tra skill thực sự có trong client; giữ quy ước và API của dự án. Chỉ mở phiên phỏng vấn/chọn thiết kế khi người dùng yêu cầu hoặc còn lựa chọn ảnh hưởng đáng kể chưa thể quyết định từ phạm vi đã giao.
+Reuse the boundary/module analysis section of `improve-codebase-architecture` and `api-and-interface-design` when changing contracts. Look up the actual skill available in the client; keep the project's conventions and APIs. Open the interview/design selection session only when the user requests it or there are significant impact options that cannot be decided from the assigned scope.
 
-## 3. Kiểm nguồn và hợp đồng nền tảng
+## 3. Check source and platform contract
 
-Với khả năng API, giới hạn provider hoặc hành vi thư viện làm nền cho thiết kế, dùng Context7 nếu có, rồi đối chiếu tài liệu chính thức đúng phiên bản khi chi tiết còn chưa rõ. Dùng schema tool thực tế; khi thiếu công cụ, đọc nguồn chính thức hoặc code/version cục bộ được phép và ghi giới hạn.
+With API capabilities, limited provider or library behavior underpinning the design, use Context7 if available, then compare official documentation to the correct version when details are unclear. Use a practical schema tool; When tools are lacking, reading the official source or local code/version is allowed and limited logging.
 
-Ghi nguồn kèm locator, phiên bản/ngày, phạm vi áp dụng và phần thực sự đã đọc. Tách công bố hỗ trợ, cấu hình hợp lệ và hành vi đã chạy. Tra bằng `evidence-research` khi phải đối chiếu nhiều nguồn; lỗi truy cập chỉ chứng minh phần đó chưa kiểm.
+Record source with locator, version/date, scope of application and actually read portion. Separate declaration of support, valid configuration, and run behavior. Consult `evidence-research` when having to compare multiple sources; Access errors only prove that part has not been checked.
 
-**Đạt bước này:** khả năng bắt buộc có bằng chứng đúng phiên bản hoặc được đưa thành giả định cần thử; không dùng tên tính năng hay config parse được thay bằng chứng thực thi.
+**Pass this step:** possibility requires proof of the correct version or is made into a hypothesis to be tested; Do not use feature names or config parse replaced by implementation credentials.
 
-## 4. Tính và thử giả định quyết định
+## 4. Calculate and test the decision assumption
 
-Khi tải, độ trễ, dữ liệu hoặc chi phí ảnh hưởng lựa chọn, đọc [kiểm định lượng](references/quantitative-checks.md). Tính các số quyết định bằng công cụ thực thi sẵn có; giữ input, công thức, đơn vị, lệnh và kết quả để kiểm lại. So cả trạng thái bình thường lẫn tình huống xấu hợp lý; nêu phần phụ thuộc giả định.
+When load, latency, data or cost affects selection, read [quality control](references/quantitative-checks.md). Calculate decision numbers using off-the-shelf execution tools; Keep input, formulas, units, commands and results for review. Compare both the normal state and the reasonably bad situation; state the assumed dependency.
 
-Với giả định còn thiếu có thể làm phương án không đáp ứng yêu cầu, thiết kế một thử nghiệm nhỏ: giả thuyết, môi trường, dữ liệu, ngưỡng đạt/trượt và hành động theo kết quả. Chạy trong quyền và tài nguyên hiện có nếu phạm vi cho phép. Thử nghiệm có side effect ngoài phạm vi hoặc chi phí mới cần quyền cho chính hành động đó; tiếp tục phần độc lập được phép.
+With missing assumptions that could cause the solution to not meet the requirements, design a small experiment: hypothesis, environment, data, pass/fail threshold, and act on the results. Run within existing permissions and resources if scope allows. Testing that has an out-of-scope side effect or cost requires permission for the action itself; Continuing the independent part is allowed.
 
-Ghi rõ bằng chứng ở mức tính toán, fixture/mock, sandbox hay client/provider/thiết bị thật. Thử nghiệm phải chạm đúng đầu ra lớp kế tiếp nhận; test giả lập không xác nhận tác dụng thật của provider. Nếu chưa thể chạy, ghi phép thử đang chờ và hệ quả đối với lựa chọn.
+Specify evidence at the compute, fixture/mock, sandbox or client/provider/real device level. The test must touch the correct receiving next layer output; Simulation tests do not confirm the actual performance of the provider. If it cannot be run, write down the pending test and the consequences for the choice.
 
-**Đạt bước này:** số quyết định có phép tính đã chạy; giả định trọng yếu có kết quả thử hoặc phương án được ghi có điều kiện và chỉ rõ bước kiểm trước cam kết phụ thuộc.
+**Pass this step:** number of decisions whose calculations were run; Critical assumptions have test results or options recorded with conditions and clearly indicate the test step before the dependent commitment.
 
-## 5. Kiểm đường triển khai và thất bại
+## 5. Check implementation path and failure
 
-Theo ranh giới thực sự thay đổi, kiểm các yếu tố áp dụng:
+According to the actual boundary change, check the applicable factors:
 
-- Auth/quyền, dữ liệu nhạy cảm, tenant và vị trí giữ secret; dựa trên exposure và quyền hiện có.
-- Invariant dữ liệu, cạnh tranh/transaction, retry/idempotency, timeout với kết quả chưa biết, mất kết nối và đồng bộ lại.
-- Mất dependency, giới hạn tải, backpressure, degraded mode và khả năng quan sát lỗi qua log/metric có chủ đích.
-- Tương thích caller, migration/backfill, backup và phục hồi, rollout/rollback cùng giới hạn khi dữ liệu đã biến đổi.
+- Auth/permissions, sensitive data, tenant and secret location; based on exposure and existing permissions.
+- Invariant data, contention/transaction, retry/idempotency, timeout with unknown result, lost connection and resynchronization.
+- Loss of dependency, load limit, backpressure, degraded mode and intentional error visibility via log/metric.
+- Caller compatibility, migration/backfill, backup and recovery, rollout/rollback, and limits when data has changed.
 
-Chọn lát triển khai đầu tiên chứng minh luồng xuyên lớp quan trọng. Ghi phụ thuộc, tiêu chí đạt, môi trường nghiệm thu, điều kiện dừng và cách kiểm trên bản người dùng thực sự dùng. Tách phần làm ngay khỏi phần cần đủ bằng chứng; dùng mốc theo đầu ra thay vì bịa thời lượng chính xác.
+Select the first implementation slice that demonstrates significant cross-layer flow. Record dependencies, pass criteria, acceptance environment, stop conditions and test methods on the version the user actually uses. Separate the part that needs to be done immediately from the part that requires sufficient evidence; Use output milestones instead of inventing exact durations.
 
-Các mục này là kiểm thiết kế trong phạm vi. Nếu cần báo cáo bảo mật chuyên biệt, dùng skill tương ứng khi đúng điều kiện kích hoạt và quyền; giữ giới hạn ngôn ngữ/tool của skill đó.
+These items are in-scope design checks. If you need specialized security reports, use the corresponding skill with the correct activation conditions and permissions; keep the language/tool ​​limit of that skill.
 
-## 6. Phản biện chính kế hoạch cuối
+## 6. Critical review of the final plan
 
-Với quyết định đáng kể, khi có công cụ và quyền phân công, dùng reviewer mới, tách khỏi lịch sử tác giả. Đọc [giao reviewer](references/final-plan-review.md) và gửi prompt tự chứa với yêu cầu gốc, nguồn/dữ liệu cần thiết và phiên bản kế hoạch cần kiểm.
+With a significant decision, when you have the tools and assignment rights, use a new reviewer, separate from the author's history. Read [giao reviewer](references/final-plan-review.md) and sends a self-contained prompt with the original request, required source/data, and plan version to check.
 
-Reviewer kiểm khả thi, phương án bị bỏ qua, nguồn, phép tính, giả định chung và ca thất bại; tự suy ra phép kiểm quyết định từ dữ liệu gốc. Chạy lại model của tác giả chỉ chứng minh tái lập. Reviewer không nhận verdict mong muốn hay chỉ bản tóm tắt do tác giả chọn.
+Reviewer checks feasibility, abandoned options, sources, calculations, general assumptions and failure cases; deduce the decision test from the original data. Rerunning the author's model only proves reproducibility. The reviewer does not receive the desired verdict or only the summary chosen by the author.
 
-Không có công cụ hoặc quyền tách reviewer thì tự rà theo cùng tiêu chí và ghi **chưa review độc lập**. Giữ model, reasoning, quyền và provider hiện có. Số reviewer hay sự đồng ý không thay bằng chứng.
+If you don't have the tools or permission to separate the reviewer, then review it yourself according to the same criteria and record it. **has not yet been independently reviewed**. Keep the existing model, reasoning, permissions, and providers. Reviewer numbers or approvals do not replace evidence.
 
-Sửa theo finding đã xác minh và kiểm lại phần thay đổi cùng ảnh hưởng liên quan. Kết quả review gắn với phiên bản/file đã đọc; kế hoạch đổi phải kiểm lại phần ảnh hưởng trước khi kế thừa kết luận.
+Edit according to the verified finding and review the changes and related effects. Review results are tied to the version/file read; The change plan must check the impact before inheriting the conclusion.
 
-## Bàn giao và điều kiện tiến tiếp
+## Handover and conditions for moving forward
 
-Trả khuyến nghị cùng lý do, so sánh phương án, bằng chứng/giả định, các phép tính và thử nghiệm đã/chưa chạy, kế hoạch triển khai/nghiệm thu, findings còn mở. Bảng hoặc file phụ chỉ cần khi giúp truy nguyên; tránh sao chép cùng kết luận vào nhiều tài liệu.
+Return recommendations with reasons, compare options, evidence/assumptions, calculations and tests that have/have not been run, implementation/acceptance plan, open findings. Secondary tables or files are only needed to help with traceability; Avoid copying the same conclusions into multiple documents.
 
-- **Sẵn sàng:** ràng buộc của phạm vi triển khai đã có bằng chứng đủ; không còn finding có thể làm thất bại phần đó.
-- **Có điều kiện:** nêu đúng giả định/finding còn mở, phép kiểm, ngưỡng quyết định và bước bị phụ thuộc. Có thể tiến thử nghiệm hoặc phần triển khai độc lập đã được giao.
-- **Cần đổi phương án:** bằng chứng cho thấy vi phạm ràng buộc; đề xuất lựa chọn khả thi hơn và phép kiểm còn thiếu.
+- **Ready:** constraints of implementation scope have sufficient evidence; no more finding can fail that part.
+- **Conditional:** correctly states the open assumptions/findings, tests, decision thresholds, and dependent steps. Testing can be carried out or a standalone implementation has been assigned.
+- **Need to change plan:** evidence indicates constraint violation; suggest a more feasible option and the missing test.
 
-Không chốt tính khả thi bằng điểm tự chấm. Phân biệt hoàn tất bản kế hoạch, được phép triển khai và đã nghiệm thu hệ thống; khi người dùng đã giao thực hiện, tiếp tục phần đã đủ điều kiện trong phạm vi đó.
+Do not determine feasibility by self-scoring. Distinguish between completing the plan, being allowed to deploy and having the system accepted; Once the user has assigned execution, continue the qualified part within that scope.
