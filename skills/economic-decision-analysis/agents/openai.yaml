@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phân tích quyết định kinh tế"
+  short_description: "So lựa chọn, cơ chế, phúc lợi và phân bổ"
+  default_prompt: "Dùng $economic-decision-analysis để so các phương án với hiện trạng."
